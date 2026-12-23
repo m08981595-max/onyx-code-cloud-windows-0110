@@ -1,0 +1,136 @@
+{
+ "active_provider": "mock-ok",
+ "last_workspace": "D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110",
+ "last_session_id": "ui-1005",
+ "language": "en",
+ "providers": [
+  {
+   "name": "mock-canary",
+   "base_url": "http://127.0.0.1:18718/ok/v1",
+   "model": "mock-a",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-throwaway",
+   "base_url": "http://127.0.0.1:18718/ok/v1",
+   "model": "mock-a",
+   "models_n": 1,
+   "models_first": "mock-a",
+   "models_last": "mock-a"
+  },
+  {
+   "name": "mock-ok",
+   "base_url": "http://127.0.0.1:18718/ok/v1",
+   "model": "mock-a",
+   "models_n": 6,
+   "models_first": "mock-a",
+   "models_last": "mock-md-ar"
+  },
+  {
+   "name": "mock-hang",
+   "base_url": "http://127.0.0.1:18718/hang/v1",
+   "model": "mock-h",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-drop",
+   "base_url": "http://127.0.0.1:18718/drop/v1",
+   "model": "mock-d",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-closed",
+   "base_url": "http://127.0.0.1:18799/ok/v1",
+   "model": "mock-x",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-slow",
+   "base_url": "http://127.0.0.1:18718/slow/v1",
+   "model": "mock-s",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-wrongkey",
+   "base_url": "http://127.0.0.1:18718/ok/v1",
+   "model": "mock-a",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-429",
+   "base_url": "http://127.0.0.1:18718/err429/v1",
+   "model": "mock-r",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-badjson",
+   "base_url": "http://127.0.0.1:18718/badjson/v1",
+   "model": "mock-j",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-zero",
+   "base_url": "http://127.0.0.1:18718/zero/v1",
+   "model": "mock-z",
+   "models_n": 1,
+   "models_first": "mock-z-old",
+   "models_last": "mock-z-old"
+  },
+  {
+   "name": "mock-flaky",
+   "base_url": "http://127.0.0.1:18718/flaky/v1",
+   "model": "flaky-a",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-changing",
+   "base_url": "http://127.0.0.1:18718/changing/v1",
+   "model": "m26-old",
+   "models_n": 1,
+   "models_first": "m26-old",
+   "models_last": "m26-old"
+  },
+  {
+   "name": "mock-many185",
+   "base_url": "http://127.0.0.1:18718/many185/v1",
+   "model": "mock-many-000",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  },
+  {
+   "name": "mock-gone",
+   "base_url": "http://127.0.0.1:18718/gone/v1",
+   "model": "mock-gone-model",
+   "models_n": 2,
+   "models_first": "mock-gone-model",
+   "models_last": "mock-a"
+  },
+  {
+   "name": "mock-e08",
+   "base_url": "http://127.0.0.1:18718/ok/v1/chat/completions",
+   "model": "mock-a",
+   "models_n": 0,
+   "models_first": null,
+   "models_last": null
+  }
+ ]
+}

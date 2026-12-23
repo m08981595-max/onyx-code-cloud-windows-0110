@@ -1,0 +1,4 @@
+{
+ "clipboard": "abc مرحبا 123",
+ "expected": "abc مرحبا 12"
+}

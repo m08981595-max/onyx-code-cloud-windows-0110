@@ -1,0 +1,6 @@
+{
+ "copy_shift": "SENTINEL-CLOUD0110",
+ "cut_shift": "SENTINEL-CLOUD0110-CUT",
+ "copy_mouse": "SENTINEL-CLOUD0110-MOUSE",
+ "expected_tail": "نهاية"
+}

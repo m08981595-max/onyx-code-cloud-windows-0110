@@ -1,0 +1,451 @@
+13:02:24 === phase preflight_home ===
+13:02:27 display {'ok_1920x1080': True, 'detail': 'before=(1024, 768) rc=0 after=(1920, 1080)', 'screen_after': (1920, 1080), 'dpi': None}
+13:02:27 [ST-04] PASS بصمة EXE مطابقة 2045448e345e… (ZIP تُتحقق في الـworkflow قبل الفك)
+13:02:27 [ST-01] PASS تخطيط portable: exe+cmd بلا مثبت، data-preview بجانب exe عبر الـlauncher (سحابة، لا جهاز)
+13:02:27 [ST-14] PASS PARITY 0/425/31 منفصلة؛ Preview لا يُدّعى توأمًا في هذا التقرير
+13:02:28 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:02:33 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:02:36 shot cloud0110-00-home-ar.png
+13:02:36 [ST-06] PASS إقلاع بارد حتى ظهور النافذة 0.5s على runner سحابي
+13:02:36 [ST-02] PASS العملية حية بعد الإقلاع: {"Id":4564,"WS_MB":113.1,"CPU_s":3.52}
+13:02:36 [P-01] PASS settings مزروعة (مزودون/جلسة) قُرئت كما هي عند أول إقلاع — نظير حفظ data-preview
+13:02:36 [F-01] NOT_RUN مساحة العمل ظاهرة بالشريط — حسم بصري
+13:02:36 [F-02] NOT_RUN جلسة اهلا محفوظة تحت المساحة — حسم بصري
+13:02:36 [R-01] NOT_RUN فقاعة مستخدم عربية — حسم بصري
+13:02:36 [R-02] NOT_RUN رد مساعد عربي Markdown — حسم بصري
+13:02:36 [R-03] NOT_RUN عربي مختلط ONYX 123 — حسم بصري
+13:02:36 [R-04] NOT_RUN عنوان اهلا بالشريط والرأس — حسم بصري
+13:02:36 [R-06] NOT_RUN نقاط قائمة عربية — حسم بصري
+13:02:36 [R-07] NOT_RUN زر Quote قرب المحتوى العربي — حسم بصري
+13:02:36 [R-12] NOT_RUN أسطر عربية طويلة تلتف — حسم بصري
+13:02:36 [R-13] NOT_RUN كود/مسارات LTR داخل عربي — حسم بصري
+13:02:36 [ST-12] NOT_RUN الماسكوت لا يحجب Composer — حسم بصري (يُعاد مع قائمة نماذج مفتوحة)
+13:02:36 [ST-13] NOT_RUN صفوف أدوات/أيقونات — حسم بصري؛ لا صفوف أدوات مزروعة، قد يبقى غير محسوم
+13:02:38 shot cloud0110-R05-top-ar.png
+13:02:38 [R-05] NOT_RUN أول سطر رد عربي عند أعلى التمرير — حسم بصري؛ الإنجليزي في R05-top-en
+13:02:41 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:02:46 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:02:46 shot cloud0110-R05-top-en.png
+13:02:48 shot cloud0110-R05-top-en.png
+13:02:51 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:02:56 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:02:57 shot cloud0110-R14-md-ar.png
+13:02:57 [R-14] NOT_RUN جدول/عناوين/رابط Markdown عربي — حسم بصري
+13:02:57 === phase preflight_home done in 32.8s ===
+13:02:57 === phase composer_r10 ===
+13:02:58 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:03:02 shot cloud0110-R08-composer-ar.png
+13:03:02 [R-08] NOT_RUN كتابة عربية مشكّلة يمينًا في Composer — حسم بصري
+13:03:02 shot cloud0110-R09-caret-left1.png
+13:03:03 shot cloud0110-R09-caret-right1.png
+13:03:04 shot cloud0110-R09-caret-home.png
+13:03:05 shot cloud0110-R09-caret-end.png
+13:03:05 [R-09] NOT_RUN مواضع caret عربي (left/right/home/end) — حسم بصري من 4 لقطات
+13:03:08 shot cloud0110-R10-selected.png
+13:03:12 shot cloud0110-R10-after-cut.png
+13:03:17 shot cloud0110-R10-mouse-selected.png
+13:03:19 [R-10] FAIL نسخ Shift='SENTINEL-CLOUD0110' قص='SENTINEL-CLOUD0110-CUT' والمتوقع «نهاية» (sentinel أو نص كامل = عطل 0.1.9)
+13:03:25 [R-15] FAIL المنسوخ 'SENTINEL-CLOUD0110-ALL' != النص 'اختبار R0110: مرحبا ONYX 123 نهاية'
+13:03:29 shot cloud0110-R11-after-backspace.png
+13:03:31 [R-11] NOT_RUN غير محسوم آليًا: بعد الحذف 'abc مرحبا 123' والمتوقع 'abc مرحبا 12' — قد يكون موضع caret مختلفًا، حسم بصري
+13:03:32 === phase composer_r10 done in 34.5s ===
+13:03:32 === phase settings_tour ===
+13:03:33 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:03:33 shot cloud0110-S-home-before.png
+13:03:34 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:03:36 shot cloud0110-S01-settings-open.png
+13:03:36 [S-01] NOT_RUN فتح Settings من الشريط — حسم بصري
+13:03:36 [S-02] NOT_RUN تبويبات Settings الثمانية — حسم بصري
+13:03:36 [S-03] NOT_RUN تمييز تبويب Models النشط — حسم بصري
+13:03:36 [S-04] NOT_RUN زر إغلاق X أعلى يمين المودال — حسم بصري
+13:03:36 [S-05] NOT_RUN تعتيم الخلفية خلف المودال — حسم بصري
+13:03:36 [S-10] NOT_RUN مسافة شارة active عن اسم المزود — حسم بصري
+13:03:36 [S-11] NOT_RUN نص شرح Models — حسم بصري
+13:03:36 [S-12] NOT_RUN زر Add model provider — حسم بصري
+13:03:36 [S-13] NOT_RUN بطاقة مزود: اسم/رابط/نموذج — حسم بصري
+13:03:36 [S-14] NOT_RUN أزرار Edit/Discover/Delete — حسم بصري
+13:03:36 [S-15] NOT_RUN حالة active خضراء — حسم بصري
+13:03:38 shot cloud0110-S09-tab-account.png
+13:03:39 shot cloud0110-S09-tab-general.png
+13:03:41 shot cloud0110-S09-tab-models.png
+13:03:42 shot cloud0110-S09-tab-presets.png
+13:03:44 shot cloud0110-S09-tab-remote.png
+13:03:45 shot cloud0110-S09-tab-language.png
+13:03:47 shot cloud0110-S09-tab-services.png
+13:03:48 shot cloud0110-S09-tab-about.png
+13:03:48 [S-09] NOT_RUN ارتفاع المودال مقابل محتوى كل تبويب (8 لقطات S09-tab-*) — قرار بصري لكل تبويب
+13:03:48 [S-19] NOT_RUN تبويبات Account..About تفتح بلا كسر — حسم بصري من لقطات S09-tab-*
+13:03:52 shot cloud0110-S20-edit-open.png
+13:03:54 shot cloud0110-S20-back-models.png
+13:03:54 [S-20] NOT_RUN رجوع Models يحفظ حالة Edit — حسم بصري قبل/بعد
+13:03:55 shot cloud0110-S17-tab1.png
+13:03:58 shot cloud0110-S17-tab6.png
+13:04:01 shot cloud0110-S17-tab11.png
+13:04:04 shot cloud0110-S17-tab16.png
+13:04:04 [S-17] NOT_RUN تنقل Tab بين التبويبات والحقول (لقطات S17) — حسم بصري لحلقة التركيز
+13:04:06 shot cloud0110-S07-after-esc.png
+13:04:06 [S-07] NOT_RUN غير محسوم آليًا: فرق الصورة غير حاسم فتح=0.0 إغلاق=0.0
+13:04:07 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:04:09 shot cloud0110-S08-open.png
+13:04:11 shot cloud0110-S08-outside-click.png
+13:04:12 [S-08] PASS النقر خارج المودال أغلقه (فرق صورة=3.2)
+13:04:13 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:04:15 shot cloud0110-S06-open.png
+13:04:17 shot cloud0110-S06-after-x.png
+13:04:18 [S-06] PASS النقر على X أغلق Settings (فرق صورة=3.2)
+13:04:18 === phase settings_tour done in 46.6s ===
+13:04:18 === phase model_menu ===
+13:04:19 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:04:21 shot cloud0110-M14-menu-top.png
+13:04:21 [M-14] NOT_RUN قائمة Composer تعرض النماذج — حسم بصري (185 في مرحلة many185)
+13:04:21 [M-15] NOT_RUN قائمة Composer قابلة للتمرير ضمن الشاشة — حسم بصري
+13:04:21 [M-17] NOT_RUN قسم Effort بعد النماذج — حسم بصري
+13:04:21 [M-18] NOT_RUN علامة النموذج الحالي في Composer — حسم بصري
+13:04:25 shot cloud0110-M16-menu-search.png
+13:04:25 [M-16] NOT_RUN بحث داخل قائمة Composer — حسم بصري
+13:04:27 shot cloud0110-M19-after-pick.png
+13:04:56 shot cloud0110-M19-sent.png
+13:04:56 [M-19] NOT_RUN غير محسوم آليًا: اختيار الصف آليًا غير حاسم (post=None) — معايرة من اللقطة
+13:04:56 [M-20] NOT_RUN غير محسوم آليًا: لم يُثبت اختيار Composer أولًا
+13:04:56 === phase model_menu done in 37.9s ===
+13:04:56 === phase discover ===
+13:04:59 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:05:04 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:05:05 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:05:07 shot cloud0110-disc-mock-many185-before.png
+13:05:28 shot cloud0110-disc-mock-many185-after.png
+13:05:29 [M-30] FAIL العدد/الترتيب غير متوقع: n=0
+13:05:29 [E-10] FAIL Discover 185 لم يكتمل/بطيء: n=0 dt=20.33s
+13:05:30 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:05:34 shot cloud0110-M04-edit-many185.png
+13:05:34 [M-04] NOT_RUN قائمة النماذج داخل Edit — حسم بصري
+13:05:34 [M-05] NOT_RUN شرح click to use / + separate provider — حسم بصري
+13:05:34 [M-06] NOT_RUN زر + بجانب كل نموذج — حسم بصري
+13:05:34 [M-10] NOT_RUN النموذج الحالي مميز دون تمرير — حسم بصري
+13:05:52 shot cloud0110-M07-M08-last-row.png
+13:05:52 [M-07] NOT_RUN تمرير Settings حتى آخر نموذج — حسم بصري
+13:05:52 [M-08] NOT_RUN آخر صف غير مقصوص (آخر نموذج بالحالة None) — حسم بصري
+13:05:57 shot cloud0110-M09-settings-search.png
+13:05:57 [M-09] NOT_RUN بحث/فلترة داخل 185 في Settings — حسم بصري
+13:06:00 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:06:05 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:06:07 shot cloud0110-M14-menu-185-top.png
+13:06:21 shot cloud0110-M14-menu-185-end.png
+13:06:24 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:06:29 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:06:32 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:06:37 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:06:38 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:06:40 shot cloud0110-disc-mock-changing-before.png
+13:07:01 shot cloud0110-disc-mock-changing-after.png
+13:07:03 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:07:20 shot cloud0110-M26-second.png
+13:07:21 [M-26] FAIL قوائم غير متوقعة: أولى=['m26-old'] ثانية=['m26-old']
+13:07:24 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:07:29 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:07:30 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:07:32 shot cloud0110-disc-mock-flaky-before.png
+13:07:53 shot cloud0110-disc-mock-flaky-after.png
+13:07:55 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:08:12 shot cloud0110-E04-after-fail.png
+13:08:13 [E-04] FAIL القائمة بعد الفشل [] — فُقدت/تغيّرت
+13:08:16 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:08:21 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:08:22 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:08:24 shot cloud0110-disc-mock-zero-before.png
+13:08:45 shot cloud0110-disc-mock-zero-after.png
+13:08:46 [E-03] FAIL بقيت قائمة قديمة بعد 0: ['mock-z-old']
+13:08:48 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:08:53 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:08:54 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:08:57 shot cloud0110-disc-mock-badjson-before.png
+13:09:17 shot cloud0110-disc-mock-badjson-after.png
+13:09:18 [E-05] NOT_RUN رد /models مشوّه: لا انهيار ولا نماذج وهمية؛ نص الخطأ بصري — حسم مراجع
+13:09:21 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:09:26 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:09:27 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:09:29 shot cloud0110-disc-mock-429-before.png
+13:09:50 shot cloud0110-disc-mock-429-after.png
+13:09:51 [E-07] NOT_RUN 429 أثناء Discover يعرض retry-after — حسم بصري (mock أرسل Retry-After: 7)
+13:09:53 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:09:58 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:09:59 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:10:02 shot cloud0110-disc-mock-wrongkey-before.png
+13:10:22 shot cloud0110-disc-mock-wrongkey-after.png
+13:10:23 [E-01] NOT_RUN Discover بمفتاح خاطئ: خطأ مقروء لا انهيار — حسم بصري (mock رد 401)
+13:10:25 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:10:31 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:10:32 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:10:39 shot cloud0110-E09-long-unicode.png
+13:10:40 [E-09] NOT_RUN أسماء نماذج طويلة/Unicode لا تكسر البطاقة — حسم بصري
+13:10:43 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:10:48 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:10:49 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:10:53 shot cloud0110-M29-no-models.png
+13:10:54 [M-29] NOT_RUN اكتشاف مزود بلا نماذج سابقة يعرض إرشادًا — حسم بصري
+13:10:54 === phase discover done in 358.2s ===
+13:10:54 === phase slow_concurrent ===
+13:10:57 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:11:02 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:11:03 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:11:08 shot cloud0110-M28-testing.png
+13:11:08 [M-28] NOT_RUN حالة testing… أثناء الاكتشاف — حسم بصري
+13:11:09 shot cloud0110-ST07-tab-during.png
+13:11:11 shot cloud0110-E11-closed-during.png
+13:11:42 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:11:45 shot cloud0110-E11-reopened.png
+13:11:46 [E-11] FAIL نتيجة Discover البطيء لم تصل بعد الإغلاق والعودة
+13:11:46 [E-12] NOT_RUN غير محسوم آليًا: models=[] others_changed=['mock-ok']
+13:11:46 [ST-07] NOT_RUN تنقل تبويبات أثناء Discover بطيء استجاب (لقطة عند 3.55s) — حسم بصري لعدم التجميد
+13:11:48 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:11:53 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:11:54 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:11:59 shot cloud0110-M27-concurrent.png
+13:12:40 [M-27] NOT_RUN غير محسوم آليًا: النقر الثاني/النتائج غير حاسمة slow=[] changing=['m26-old']
+13:12:40 === phase slow_concurrent done in 105.7s ===
+13:12:40 === phase e02_errors ===
+13:12:43 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:12:48 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:12:49 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:13:12 shot cloud0110-E02-mock-closed-20s.png
+13:13:12 E02 mock-closed elapsed=20.9 alive=True
+13:13:13 shot cloud0110-E02-mock-closed-retry.png
+13:13:17 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:13:22 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:13:23 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:13:46 shot cloud0110-E02-mock-drop-20s.png
+13:13:46 E02 mock-drop elapsed=20.9 alive=True
+13:13:47 shot cloud0110-E02-mock-drop-retry.png
+13:13:51 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:13:56 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:13:57 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:14:10 shot cloud0110-E02-mock-hang-10s.png
+13:14:10 E02 mock-hang elapsed=10.9 alive=True
+13:14:30 shot cloud0110-E02-mock-hang-30s.png
+13:14:30 E02 mock-hang elapsed=31.0 alive=True
+13:14:59 shot cloud0110-E02-mock-hang-60s.png
+13:14:59 E02 mock-hang elapsed=60.1 alive=True
+13:15:01 shot cloud0110-E02-mock-hang-retry.png
+13:15:02 [E-02] NOT_RUN Discover بلا شبكة (منفذ مغلق/drop/hang حتى 60s): أخطاء وزر إعادة محاولة — حسم بصري من اللقطات
+13:15:02 === phase e02_errors done in 141.7s ===
+13:15:02 === phase providers_crud ===
+13:15:04 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:15:09 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:10 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:15 shot cloud0110-P02-P03-edit-fields.png
+13:15:15 [P-02] NOT_RUN حقول Name/Base URL/Model في Edit — حسم بصري
+13:15:15 [P-03] NOT_RUN API key مقنّع افتراضيًا — حسم بصري
+13:15:17 shot cloud0110-P04-eye-show.png
+13:15:18 shot cloud0110-P04-eye-hide.png
+13:15:18 [P-04] NOT_RUN عين إظهار/إخفاء المفتاح (لقطتا show/hide، مفتاح وهمي) — حسم بصري
+13:15:21 shot cloud0110-M21-plus-copy.png
+13:15:21 [M-21] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+13:15:21 [M-22] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+13:15:21 [M-23] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+13:15:21 [M-24] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+13:15:24 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:15:29 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:30 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:39 shot cloud0110-P07-renamed.png
+13:15:42 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:15:47 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:47 [P-07] FAIL الاسم الجديد غير موجود بعد إعادة التشغيل
+13:15:47 [P-05] FAIL التعديل لم يُحفظ بعد إعادة التشغيل
+13:15:50 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:15:55 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:15:56 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:05 shot cloud0110-P08-duplicate-name.png
+13:16:06 [P-08] NOT_RUN لم يُحفظ اسم مكرر ثانٍ في الحالة؛ رسالة الرفض/التمييز بصرية — حسم مراجع
+13:16:08 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:16:13 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:14 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:19 shot cloud0110-P13-P14-edit-before.png
+13:16:23 shot cloud0110-P13-bad-url.png
+13:16:24 [P-13] NOT_RUN Base URL الخاطئ لم يُحفظ؛ نص الرسالة بصري — حسم مراجع
+13:16:24 [P-14] NOT_RUN مفتاح فارغ: لم يُفرَّغ آليًا حاسمًا (حقل مقنّع) — لقطة Edit وحسم بصري/يدوي
+13:16:27 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:16:32 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:33 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:35 shot cloud0110-P11-before-delete-active.png
+13:16:37 shot cloud0110-P09-delete-confirm.png
+13:16:39 shot cloud0110-P11-after-delete.png
+13:16:40 [P-09] NOT_RUN غير محسوم آليًا: نقر الحذف/التأكيد آليًا غير حاسم — معايرة من اللقطة
+13:16:40 [P-11] NOT_RUN غير محسوم آليًا: الحذف لم يتم آليًا
+13:16:43 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:16:48 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:16:49 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:17:00 shot cloud0110-P06-add-provider-area.png
+13:17:01 [P-06] NOT_RUN Add provider ثم حفظ بعد إعادة تشغيل — زر غير معاير آليًا، حسم بصري/يدوي من اللقطة
+13:17:03 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:17:08 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:17:08 [P-16] FAIL النماذج تغيّرت بعد إعادة التشغيل: 0->0
+13:17:08 === phase providers_crud done in 126.7s ===
+13:17:08 === phase send_flows ===
+13:17:11 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:17:16 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:17:17 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:17:22 shot cloud0110-M11-edit-models.png
+13:17:24 shot cloud0110-M11-after-pick.png
+13:17:25 shot cloud0110-M12-chip-after.png
+13:17:25 [M-11] NOT_RUN غير محسوم آليًا: نقر صف النموذج آليًا غير حاسم model=mock-a — معايرة من اللقطة
+13:17:25 [M-12] NOT_RUN غير محسوم آليًا: لم يُثبت اختيار Settings
+13:17:25 [M-13] NOT_RUN غير محسوم آليًا: لم يُثبت اختيار Settings
+13:17:27 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:17:32 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:17:35 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:17:40 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:18:09 shot cloud0110-E08-sent.png
+13:18:09 [E-08] NOT_RUN غير محسوم آليًا: الإرسال لم يصل mock
+13:18:12 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:18:17 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:18:44 shot cloud0110-E06-gone-error.png
+13:18:46 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:18:51 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:19:21 shot cloud0110-E06-after-switch.png
+13:19:21 [E-06] NOT_RUN غير محسوم آليًا: post=None alive=True post2=None
+13:19:23 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:19:28 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:19:31 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:19:36 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:20:08 shot cloud0110-R14-sent-md.png
+13:20:10 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:20:15 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:20:18 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:20:23 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:20:29 shot cloud0110-ST08-streaming.png
+13:20:32 shot cloud0110-ST08-after-stop.png
+13:20:32 [ST-08] NOT_RUN بث بطيء ثم نقر موضع Stop؛ النافذة حية=True — حسم بصري للإيقاف الفعلي
+13:20:34 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:20:39 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:20:42 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:20:47 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:20:49 shot cloud0110-ST11-session-a.png
+13:21:06 shot cloud0110-ST11-session-b.png
+13:21:06 [ST-11] NOT_RUN غير محسوم آليًا: توازي جلستين بنموذجين مختلفين يحتاج تبديل نموذج لكل جلسة عبر UI غير المعاير — محاولة جزئية
+13:21:09 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:21:14 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:21:14 === phase send_flows done in 245.1s ===
+13:21:14 === phase folders ===
+13:21:15 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:21:15 shot cloud0110-F03-plus.png
+13:21:15 [F-03] NOT_RUN زر + لإضافة مساحة — حسم بصري
+13:21:18 shot cloud0110-F04-native-picker.png
+13:21:18 [F-04] NOT_RUN فتح منتقي مجلد Windows الأصلي — حسم بصري
+13:21:20 shot cloud0110-F05-after-cancel.png
+13:21:20 [F-05] PASS إلغاء المنتقي لم يغيّر المساحة في الحالة
+13:21:21 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:21:24 shot cloud0110-F06-picker.png
+13:21:27 shot cloud0110-F06-path-typed.png
+13:21:30 shot cloud0110-F06-after-enter.png
+13:21:33 shot cloud0110-F06-after-select.png
+13:21:34 [F-06] NOT_RUN غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\ws-cloud0110
+13:21:34 [F-07] NOT_RUN غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\ws-cloud0110
+13:21:34 [F-08] NOT_RUN غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\ws-cloud0110
+13:21:35 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:21:38 shot cloud0110-F09-picker.png
+13:21:41 shot cloud0110-F09-path-typed.png
+13:21:44 shot cloud0110-F09-after-enter.png
+13:21:47 shot cloud0110-F09-after-select.png
+13:21:48 [F-09] NOT_RUN غير محسوم آليًا: اعتماد D: غير حاسم last_workspace=D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\ws-cloud0110
+13:21:50 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:21:54 shot cloud0110-F10-picker.png
+13:21:57 shot cloud0110-F10-path-typed.png
+13:21:59 shot cloud0110-F10-after-enter.png
+13:22:02 shot cloud0110-F10-after-select.png
+13:22:03 [F-10] NOT_RUN غير محسوم آليًا: اعتماد UNC غير حاسم last_workspace=D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\ws-cloud0110 (محاكاة SMB محلية)
+13:22:04 icacls deny 0 processed file: D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\no-perm-0110
+Successfully processed 1 files; Failed processing 0 files
+13:22:05 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:22:08 shot cloud0110-F11-picker.png
+13:22:12 shot cloud0110-F11-path-typed.png
+13:22:14 shot cloud0110-F11-after-enter.png
+13:22:17 shot cloud0110-F11-after-select.png
+13:22:18 [F-11] NOT_RUN مجلد ACL ممنوع لم يُعتمد والمساحة السابقة باقية (حالة)؛ وضوح رسالة الخطأ بصري — حسم مراجع
+13:22:40 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=['ONYX_UI2_PICKER_FAIL', 'ONYX_UI2_WORKSPACE']
+13:22:44 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:22:48 shot cloud0110-F13-internal-picker.png
+13:22:48 [F-13] NOT_RUN منتقي داخلي fallback عند فشل الأصلي (env harness موسوم) — حسم بصري
+13:22:48 [F-14] NOT_RUN تنقل Up/Enter/Cancel/Open this folder بالداخلي — صفوف غير معايرة، حسم بصري
+13:22:48 [F-16] NOT_RUN مجلدات مخفية (dotfile + سمة Hidden) مستبعدة — حسم بصري من قائمة المنتقي
+13:22:49 shot cloud0110-F15-after-esc.png
+13:22:49 [F-15] NOT_RUN غير محسوم آليًا: إغلاق المنتقي بـEsc غير حاسم (فرق=0.0)
+13:23:11 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=['ONYX_UI2_PICKER_FAIL', 'ONYX_UI2_WORKSPACE']
+13:23:15 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:23:19 shot cloud0110-F17-huge-picker.png
+13:23:20 [F-17] NOT_RUN منتقي مجلد ضخم (1500 مجلد فرعي) فُتح؛ زمن الإقلاع+الفتح 29.33s — تحديد القائمة/عدم التجميد بصري
+13:23:41 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:23:46 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:24:07 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:24:12 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:24:12 shot cloud0110-F12-missing-workspace.png
+13:24:12 [F-12] NOT_RUN مجلد معتمد حُذف ثم إعادة تشغيل: التطبيق حي والجلسات لم تُفقد (حالة)؛ التحذير الصريح باسم المجلد بصري — حسم مراجع
+13:24:33 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:24:38 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:24:38 shot cloud0110-F18-restored.png
+13:24:38 [F-18] PASS إعادة تشغيل استعادت آخر مساحة معتمدة في الحالة واللقطة
+13:24:38 === phase folders done in 204.3s ===
+13:24:38 === phase s18_dpi ===
+13:24:39 window rect=(182, 182, 1638, 1121) screen=(1920, 1080)
+13:24:41 shot cloud0110-S18-small-home.png
+13:24:43 shot cloud0110-S18-small-drawer.png
+13:24:45 shot cloud0110-S18-small-settings.png
+13:24:47 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:24:47 shot cloud0110-S18-restored-max.png
+13:25:09 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:25:13 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:25:14 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:25:17 shot cloud0110-S18-dpi125-settings.png
+13:25:18 S18 dpi125 {'log_pixels_set': 120, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}
+13:25:39 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:25:44 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:25:45 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:25:47 shot cloud0110-S18-dpi150-settings.png
+13:25:48 S18 dpi150 {'log_pixels_set': 144, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}
+13:26:10 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:26:14 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:26:14 shot cloud0110-S18-dpi-restored.png
+13:26:14 [S-18] BLOCKED نافذة صغيرة صُوِّرت، لكن تكبير registry لم يُطبَّق على جلسة الـrunner (DPI={'125': {'log_pixels_set': 120, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}, '150': {'log_pixels_set': 144, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}, 'restored_backup': {'LogPixels': None, 'Win8DpiScaling': 0}, 'dpi_after_restore': 96}) — يحتاج logoff/جهازًا؛ لا PASS للتكبير
+13:26:14 === phase s18_dpi done in 96.4s ===
+13:26:14 === phase lang_scope ===
+13:26:36 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:26:40 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:26:40 shot cloud0110-R16-lang-ar-home.png
+13:26:41 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:26:44 shot cloud0110-S16-lang-ar-settings.png
+13:26:45 shot cloud0110-S16-lang-ar-models.png
+13:26:48 shot cloud0110-R16-lang-ar-menu.png
+13:26:49 [S-16] FAIL يبقى FAIL نطاق: تعريب Settings الكامل قرار عبد الله/ChatGPT؛ لقطات lang_ar للمراجعة ولا تُقلب PASS إلا بإثبات بصري كامل
+13:26:49 [R-16] FAIL يبقى FAIL نطاق: قلب RTL الكامل غير منفذ/قرار نطاق؛ لقطات lang_ar للمراجعة
+13:27:11 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:27:15 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:27:15 === phase lang_scope done in 61.0s ===
+13:27:15 === phase stability ===
+13:27:37 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:27:41 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:27:41 shot cloud0110-ST09-reopened.png
+13:27:41 [ST-09] FAIL الاستعادة ناقصة sessions_eq=True active=None
+13:27:43 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:27:48 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:27:48 shot cloud0110-ST10-after-kill.png
+13:27:48 [ST-10] FAIL (sim) killed=True window=True data_ok=False
+13:27:51 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:27:56 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:27:57 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:27:59 shot cloud0110-E13-readonly-settings.png
+13:28:02 shot cloud0110-E13-after-close.png
+13:28:02 [E-13] NOT_RUN settings.json read-only أثناء الحفظ: ظهور خطأ persist — حسم بصري
+13:28:06 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:28:11 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:28:14 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:28:19 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:28:20 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:28:22 shot cloud0110-P10-single-provider.png
+13:28:24 shot cloud0110-P10-delete-last.png
+13:28:26 shot cloud0110-P10-after-delete-last.png
+13:28:27 [P-10] NOT_RUN حذف آخر مزود: المزودون بعده=1؛ رسالة بدل الصمت بصرية — حسم مراجع
+13:28:32 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+13:28:37 window rect=(-8, -8, 1928, 1040) screen=(1920, 1080)
+13:28:37 [P-15] PASS canary الوهمي غائب عن كل نصوص الأدلة وسجل mock (auth_len فقط)؛ اللقطات بصرية
+13:28:37 === phase stability done in 82.2s ===
+13:28:38 COUNTS {'PASS': 11, 'FAIL': 15, 'BLOCKED': 1, 'NOT_RUN': 100, 'review_pending': 94, 'simulation': 2}
+13:28:38 results.json written
