@@ -21,6 +21,12 @@ jobs:
           Write-Host "EXE $exe"
           $env:HERMIONX_DATA_DIR = "$PWD\data-diag"
           New-Item -ItemType Directory -Force $env:HERMIONX_DATA_DIR | Out-Null
+          Write-Host '--- install Mesa llvmpipe beside exe (runner has no OpenGL 2) ---'
+          curl.exe -L --retry 5 https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-msvc.7z -o mesa.7z
+          7z.exe e mesa.7z -omesa x64/opengl32.dll x64/libgallium_wgl.dll x64/libglapi.dll | Out-Null
+          Copy-Item mesa/*.dll (Split-Path $exe) -Force
+          Get-ChildItem (Split-Path $exe) -Filter *.dll | Select-Object Name,Length
+          $env:GALLIUM_DRIVER = 'llvmpipe'
           Write-Host '--- direct exe, 25s capture ---'
           $p = Start-Process $exe -PassThru -RedirectStandardOutput out.txt -RedirectStandardError err.txt -WorkingDirectory (Split-Path $exe)
           Start-Sleep 25
