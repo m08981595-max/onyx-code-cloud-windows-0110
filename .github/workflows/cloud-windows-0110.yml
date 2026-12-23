@@ -62,12 +62,23 @@ jobs:
           Write-Host "EXE $($exes[0].FullName) sha256 $exeHash"
           if ($exeHash -ne $env:EXPECTED_EXE_SHA256) { throw "EXE hash mismatch: $exeHash" }
 
+      - name: Install Mesa llvmpipe beside exe (runner OpenGL is 1.1; egui_glow needs 2.0+)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          curl.exe -L --retry 5 https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-msvc.7z -o mesa.7z
+          7z.exe e mesa.7z -omesa x64/opengl32.dll x64/libgallium_wgl.dll x64/libglapi.dll | Out-Null
+          $exeDir = Split-Path (Get-ChildItem app -Recurse -Filter ONYX-CODE-Preview.exe)[0].FullName
+          Copy-Item mesa/*.dll $exeDir -Force
+          Get-ChildItem $exeDir -Filter *.dll | Select-Object Name,Length
+
       - name: Run matrix127 harness (isolated seed + local mock)
         id: harness
         shell: pwsh
         env:
           PYTHONUTF8: '1'
           PYTHONIOENCODING: 'utf-8'
+          GALLIUM_DRIVER: 'llvmpipe'
         run: |
           python cloud0110/harness.py --app-dir app --out results-raw
           $code = $LASTEXITCODE

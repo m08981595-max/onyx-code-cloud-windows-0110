@@ -7,6 +7,10 @@ from ctypes import wintypes
 
 u = ctypes.windll.user32
 k32 = ctypes.windll.kernel32
+u.mouse_event.argtypes = [wintypes.DWORD, wintypes.DWORD, wintypes.DWORD,
+                          wintypes.DWORD, ctypes.c_void_p]
+u.SetCursorPos.argtypes = [ctypes.c_int, ctypes.c_int]
+u.keybd_event.argtypes = [wintypes.BYTE, wintypes.BYTE, wintypes.DWORD, ctypes.c_void_p]
 
 # مرجع 1920x1080 (common0110/common019 + سكربتات 017/018)
 COORDS = {
@@ -117,7 +121,7 @@ def drag(x1, y1, x2, y2, w=0.8):
 def wheel(x, y, delta=-600, w=0.7):
     x, y = scale_xy(x, y)
     u.SetCursorPos(x, y); time.sleep(0.18)
-    u.mouse_event(0x0800, 0, 0, delta, 0); time.sleep(w)
+    u.mouse_event(0x0800, 0, 0, delta & 0xFFFFFFFF, 0); time.sleep(w)
 
 
 def key(vk):
