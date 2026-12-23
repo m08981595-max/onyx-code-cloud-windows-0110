@@ -1,0 +1,35 @@
+{
+ "125": {
+  "log_pixels_set": 120,
+  "window_dpi": 96,
+  "rect": [
+   -8,
+   -8,
+   1928,
+   1040
+  ],
+  "screen": [
+   1920,
+   1080
+  ]
+ },
+ "150": {
+  "log_pixels_set": 144,
+  "window_dpi": 96,
+  "rect": [
+   -8,
+   -8,
+   1928,
+   1040
+  ],
+  "screen": [
+   1920,
+   1080
+  ]
+ },
+ "restored_backup": {
+  "LogPixels": null,
+  "Win8DpiScaling": 0
+ },
+ "dpi_after_restore": 96
+}
