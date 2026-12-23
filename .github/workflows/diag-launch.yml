@@ -1,5 +1,6 @@
 name: diag-launch-0110
-'on': workflow_dispatch
+'on':
+  workflow_dispatch:
 permissions: contents: read
 jobs:
   diag:
