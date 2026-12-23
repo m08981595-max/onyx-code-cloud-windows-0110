@@ -6,6 +6,12 @@
 # S-16/R-16 يبقيان FAIL (نطاق) ما لم يثبت العكس بصريًا بمراجعة لاحقة.
 import argparse, hashlib, json, os, shutil, subprocess, sys, time, traceback
 
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mock_server, seed as seedmod
 

@@ -65,6 +65,9 @@ jobs:
       - name: Run matrix127 harness (isolated seed + local mock)
         id: harness
         shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+          PYTHONIOENCODING: 'utf-8'
         run: |
           python cloud0110/harness.py --app-dir app --out results-raw
           $code = $LASTEXITCODE
