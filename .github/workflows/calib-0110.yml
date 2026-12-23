@@ -1,0 +1,39 @@
+name: calib-0110
+'on':
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  calib:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+          PYTHONIOENCODING: 'utf-8'
+          GALLIUM_DRIVER: 'llvmpipe'
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m pip install Pillow | Out-Null
+          $b64 = (Get-ChildItem cloud0110/payload -Filter 'part-*.b64' | Sort-Object Name | ForEach-Object { Get-Content -Raw $_.FullName }) -join ''
+          [IO.File]::WriteAllBytes("$PWD\app.zip", [Convert]::FromBase64String(($b64 -replace '\s','')))
+          Expand-Archive app.zip -DestinationPath app -Force
+          $exe = (Get-ChildItem app -Recurse -Filter ONYX-CODE-Preview.exe)[0].FullName
+          curl.exe -L --retry 5 https://github.com/pal1000/mesa-dist-win/releases/download/26.3.2/mesa3d-26.3.2-release-msvc.7z -o mesa.7z
+          7z.exe e mesa.7z -omesa x64/opengl32.dll x64/libgallium_wgl.dll x64/libglapi.dll | Out-Null
+          Copy-Item mesa/*.dll (Split-Path $exe) -Force
+          # ضبط الشاشة 1920x1080 مثل harness
+          python -c "import sys; sys.path.insert(0,'cloud0110'); import winui; print(winui.set_display_1920x1080())"
+          python cloud0110/calib.py (Split-Path $exe) calib-out 2>&1 | Tee-Object calib.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calib-0110
+          path: |
+            calib-out/shots
+            calib.log
+          if-no-files-found: warn
