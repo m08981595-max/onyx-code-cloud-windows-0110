@@ -1,7 +1,8 @@
 name: diag-launch-0110
 'on':
   workflow_dispatch:
-permissions: contents: read
+permissions:
+  contents: read
 jobs:
   diag:
     runs-on: windows-latest
