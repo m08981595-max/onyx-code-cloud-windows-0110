@@ -6,7 +6,7 @@ name: cloud-windows-0110
 
 'on':
   push:
-    branches: [main]
+    branches: [cloud-windows-0110]
   workflow_dispatch:
 
 permissions:
