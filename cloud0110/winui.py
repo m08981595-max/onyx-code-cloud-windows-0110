@@ -11,6 +11,23 @@ u.mouse_event.argtypes = [wintypes.DWORD, wintypes.DWORD, wintypes.DWORD,
                           wintypes.DWORD, ctypes.c_void_p]
 u.SetCursorPos.argtypes = [ctypes.c_int, ctypes.c_int]
 u.keybd_event.argtypes = [wintypes.BYTE, wintypes.BYTE, wintypes.DWORD, ctypes.c_void_p]
+# Pointer-sized handles must not go through ctypes' default int conversion
+# (64-bit clipboard/global handles overflowed as "argument 2").
+u.SetClipboardData.argtypes = [wintypes.UINT, ctypes.c_void_p]
+u.SetClipboardData.restype = ctypes.c_void_p
+u.GetClipboardData.argtypes = [wintypes.UINT]
+u.GetClipboardData.restype = ctypes.c_void_p
+u.OpenClipboard.argtypes = [ctypes.c_void_p]
+k32.GlobalAlloc.argtypes = [wintypes.UINT, ctypes.c_size_t]
+k32.GlobalAlloc.restype = ctypes.c_void_p
+u.PostMessageW.argtypes = [ctypes.c_void_p, wintypes.UINT,
+                           ctypes.c_void_p, ctypes.c_void_p]
+u.ShowWindow.argtypes = [ctypes.c_void_p, ctypes.c_int]
+u.SetForegroundWindow.argtypes = [ctypes.c_void_p]
+u.IsWindowVisible.argtypes = [ctypes.c_void_p]
+u.GetWindowTextLengthW.argtypes = [ctypes.c_void_p]
+u.GetWindowRect.argtypes = [ctypes.c_void_p, ctypes.c_void_p]
+u.GetDpiForWindow.argtypes = [ctypes.c_void_p]
 
 # مرجع 1920x1080 (common0110/common019 + سكربتات 017/018)
 COORDS = {

@@ -103,6 +103,10 @@ def seed_data(data_dir, workspace, providers=None, language="en", active="mock-o
     }
     with open(os.path.join(data_dir, "settings.json"), "w", encoding="utf-8") as f:
         json.dump(settings, f, ensure_ascii=False, indent=1)
+    # Preview Notice acknowledged (as after a real first-run Continue click);
+    # otherwise its modal blocks every harness interaction on each launch.
+    with open(os.path.join(data_dir, "preview-notice-ack"), "w", encoding="utf-8") as f:
+        f.write("1")
     return {"providers": [p["name"] for p in settings["providers"]],
             "sessions": [s["id"] for s in summaries], "workspace": workspace}
 
