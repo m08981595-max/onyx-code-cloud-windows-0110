@@ -39,7 +39,7 @@ COORDS = {
     "tab_presets": (650, 352), "tab_remote": (650, 395), "tab_language": (650, 438),
     "tab_services": (650, 482), "tab_about": (650, 526),
     "picker_select_btn": (1325, 840), "settings_close_x": (1340, 155),
-    "plus_copy_btn": (870, 646), "edit_name_field": (1070, 388),
+    "plus_copy_btn": (870, 646), "edit_name_field": (1070, 368),
     "edit_search_field": (1050, 519), "eye_toggle": (1313, 481),
 }
 VK = {"tab": 0x09, "enter": 0x0D, "esc": 0x1B, "space": 0x20, "left": 0x25,

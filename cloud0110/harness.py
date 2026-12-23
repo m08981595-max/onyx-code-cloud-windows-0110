@@ -1344,6 +1344,18 @@ def phase_lang_scope(ctx):
 def phase_stability(ctx):
     import winui
     R = ctx.R
+    # مراحل CRUD/الحذف السابقة مدمرة (قد تفرّغ المزودين)؛ ST-09/ST-10
+    # يفحصان الاستعادة من حالة سليمة معروفة، فنعيد الزرع أولًا مع 185 نموذجًا.
+    winui.close_app(); time.sleep(1.5)
+    seedmod.seed_data(ctx.data, ctx.ws)
+    def _many(s):
+        for p in s["providers"]:
+            if p["name"] == "mock-many185":
+                p["models"] = [f"mock-many-{i:03d}" for i in range(185)]
+        s["active_provider"] = "mock-ok"
+        s["theme"] = "dark"
+    ctx.write_settings(_many)
+    winui.launch(ctx.cmd)
     # ST-09 إغلاق/إعادة فتح يستعيد جلسات ومزود ونماذج
     before = ctx.settings_summary("settings-st09-before.json")
     sessions_before = sorted(os.listdir(os.path.join(ctx.data, "sessions")))
