@@ -69,17 +69,17 @@ def write_session(data_dir, sid, title, workspace, model, messages):
 
 
 def seed_data(data_dir, workspace, providers=None, language="en", active="mock-ok",
-              last_session="sess-ar"):
+              last_session="1001"):
     """يكتب settings + 3 جلسات (عربي/إنجليزي/مختلط) ويُرجع ملخصًا بلا مفاتيح."""
     os.makedirs(data_dir, exist_ok=True)
     now = int(time.time() * 1000)
     summaries = [
-        write_session(data_dir, "sess-ar", "اهلا", workspace, "mock-a", [
+        write_session(data_dir, "ui-1001", "اهلا", workspace, "mock-a", [
             _msg("m-ar-1", "user", "اهلا، اختبار عربي ONYX 123", now - 3000),
             _msg("m-ar-2", "assistant", AR_LONG, now - 2000),
             _msg("m-ar-3", "assistant", MD_AR, now - 1000),
         ]),
-        write_session(data_dir, "sess-en", "English session", workspace, "mock-b", [
+        write_session(data_dir, "ui-1002", "English session", workspace, "mock-b", [
             _msg("m-en-1", "user", "Hello, English check 123", now - 3000),
             _msg("m-en-2", "assistant",
                  "First line of the English assistant reply for R-05 must not be clipped.\n\n"
@@ -87,7 +87,7 @@ def seed_data(data_dir, workspace, providers=None, language="en", active="mock-o
                                f"without clipping, with numbers {i}00." for i in range(1, 9)),
                  now - 2000),
         ]),
-        write_session(data_dir, "sess-mixed", "جلسة مختلطة mixed", workspace, "mock-c", [
+        write_session(data_dir, "ui-1003", "جلسة مختلطة mixed", workspace, "mock-c", [
             _msg("m-mx-1", "user", "سؤال مختلط about ONYX 123 والترتيب", now - 2000),
             _msg("m-mx-2", "assistant", "جواب مختلط: الترتيب المنطقي logical order مع 456.", now - 1000),
         ]),

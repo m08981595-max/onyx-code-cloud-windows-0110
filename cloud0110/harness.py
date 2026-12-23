@@ -333,12 +333,12 @@ def phase_preflight_home(ctx):
     R.visual("R-05", "cloud0110-R05-top-ar.png",
              "أول سطر رد عربي عند أعلى التمرير — حسم بصري؛ الإنجليزي في R05-top-en")
     R.items["R-05"]["evidence"].append("shots/cloud0110-R05-top-en.png")
-    ctx.relaunch(mutator=lambda s: s.update(last_session_id="ui-sess-en"),
+    ctx.relaunch(mutator=lambda s: s.update(last_session_id="ui-1002"),
                  shot_name="cloud0110-R05-top-en.png")
     winui.click(960, 400, 0.8)
     winui.wheel(960, 400, 4000, 1.2)
     winui.shot("cloud0110-R05-top-en.png")
-    ctx.relaunch(mutator=lambda s: s.update(last_session_id="ui-sess-ar"))
+    ctx.relaunch(mutator=lambda s: s.update(last_session_id="ui-1001"))
     # R-14 جدول/عناوين في الجلسة العربية (آخر رسالة MD)
     winui.wheel(960, 400, -4000, 1.0)
     winui.shot("cloud0110-R14-md-ar.png")

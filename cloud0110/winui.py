@@ -31,14 +31,14 @@ u.GetDpiForWindow.argtypes = [ctypes.c_void_p]
 
 # مرجع 1920x1080 (common0110/common019 + سكربتات 017/018)
 COORDS = {
-    "settings_gear": (60, 1008), "composer": (900, 870), "composer_hero": (1100, 500),
-    "send": (1528, 908), "send_hero": (1528, 504), "new_session": (140, 102),
-    "composer_model_chip": (1400, 908), "composer_menu_search": (1390, 425),
-    "folder_picker_btn": (247, 273), "edit_first": (1150, 300),
+    "settings_gear": (60, 1000), "composer": (900, 865), "composer_hero": (1100, 500),
+    "send": (1530, 900), "send_hero": (1528, 504), "new_session": (140, 102),
+    "composer_model_chip": (1400, 900), "composer_menu_search": (1390, 425),
+    "folder_picker_btn": (253, 276), "edit_first": (1150, 303),
     "tab_account": (650, 222), "tab_general": (650, 265), "tab_models": (650, 308),
     "tab_presets": (650, 352), "tab_remote": (650, 395), "tab_language": (650, 438),
     "tab_services": (650, 482), "tab_about": (650, 526),
-    "picker_select_btn": (1325, 840), "settings_close_x": (1320, 190),
+    "picker_select_btn": (1325, 840), "settings_close_x": (1340, 155),
     "plus_copy_btn": (870, 646), "edit_name_field": (1070, 388),
     "edit_search_field": (1050, 519), "eye_toggle": (1313, 481),
 }
@@ -107,9 +107,12 @@ def scale_xy(x, y):
         return int(x), int(y)
     left, top, right, bottom = rect
     w, h = max(right - left, 1), max(bottom - top, 1)
-    # النافذة المكبّرة على 1920x1080 مرجعها (0,0)؛ النافذة الصغيرة تُقاس داخلها.
-    if w >= REF_W - 40 and h >= REF_H - 80:
-        return int(left + x * w / REF_W), int(top + y * h / REF_H)
+    # Calibrated 2026-12-23 on the runner: reference coords are absolute
+    # 1920x1080 screen coords when maximized (window rect (-8,-8,1928,1040)
+    # with taskbar). Scaling by that rect shifted clicks ~30px up and
+    # missed Settings/composer. Only scale inside a genuinely small window.
+    if screen_size() == (REF_W, REF_H) and w >= REF_W - 40 and h >= REF_H - 80:
+        return int(x), int(y)
     return int(left + x * w / REF_W), int(top + y * h / REF_H)
 
 
