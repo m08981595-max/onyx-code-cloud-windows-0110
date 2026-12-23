@@ -1,0 +1,2095 @@
+{
+ "product": "ONYX CODE Preview 0.1.10",
+ "proof_level": "cloud Windows runner != owner device; visual items stay NOT_RUN/review_pending until human/C3 review of named shots",
+ "parity": "0/425/31",
+ "jarvisai": "outside matrix (503, not counted)",
+ "meta": {
+  "exe": "D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\app\\ONYX-CODE-Preview-0.1.10\\ONYX-CODE-Preview.exe",
+  "parity": "0/425/31",
+  "proof_level": "cloud Windows runner (GitHub Actions windows-latest) != owner device",
+  "started": "2026-12-23T14:01:08",
+  "runner_os": "Windows",
+  "github_run_id": "51350349656",
+  "github_sha": "6b3fbfb9fa5bd80fd4f5f89a648b4779d52cb196",
+  "exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e",
+  "expected_exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e",
+  "expected_zip_sha256": "80232ab6b24fbf461886821c188fc689f14a47bfbdd4a521a2d74549c0ebbc3b",
+  "screen_before": [
+   1024,
+   768
+  ],
+  "display": {
+   "ok_1920x1080": true,
+   "detail": "before=(1024, 768) rc=0 after=(1920, 1080)",
+   "screen_after": [
+    1920,
+    1080
+   ],
+   "dpi": null
+  },
+  "seed": {
+   "providers": [
+    "mock-ok",
+    "mock-many185",
+    "mock-changing",
+    "mock-flaky",
+    "mock-gone",
+    "mock-slow",
+    "mock-zero",
+    "mock-badjson",
+    "mock-429",
+    "mock-wrongkey",
+    "mock-hang",
+    "mock-drop",
+    "mock-closed",
+    "mock-e08",
+    "mock-canary",
+    "mock-throwaway"
+   ],
+   "sessions": [
+    "ui-1001",
+    "ui-1002",
+    "ui-1003"
+   ],
+   "workspace": "D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110"
+  },
+  "cold_start_s": 0.5,
+  "proc_after_launch": "{\"Id\":3820,\"WS_MB\":114.5,\"CPU_s\":4.25}"
+ },
+ "counts": {
+  "PASS": 29,
+  "FAIL": 4,
+  "BLOCKED": 1,
+  "NOT_RUN": 93,
+  "review_pending": 89,
+  "simulation": 2
+ },
+ "by_method": {
+  "visual": {
+   "total": 57,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 57
+  },
+  "auto-diff": {
+   "total": 4,
+   "PASS": 3,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 1
+  },
+  "scope-fail": {
+   "total": 2,
+   "PASS": 0,
+   "FAIL": 2,
+   "BLOCKED": 0,
+   "NOT_RUN": 0
+  },
+  "visual+dpi": {
+   "total": 1,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 1,
+   "NOT_RUN": 0
+  },
+  "preset-not-run": {
+   "total": 5,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 5
+  },
+  "auto-state": {
+   "total": 35,
+   "PASS": 23,
+   "FAIL": 2,
+   "BLOCKED": 0,
+   "NOT_RUN": 10
+  },
+  "auto-state+visual": {
+   "total": 10,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 10
+  },
+  "auto-state-simulation": {
+   "total": 1,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 1
+  },
+  "auto-clipboard": {
+   "total": 3,
+   "PASS": 3,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 0
+  },
+  "visual+log": {
+   "total": 5,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 5
+  },
+  "auto-log+visual-simulation": {
+   "total": 1,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 1
+  },
+  "auto-attempt": {
+   "total": 3,
+   "PASS": 0,
+   "FAIL": 0,
+   "BLOCKED": 0,
+   "NOT_RUN": 3
+  }
+ },
+ "phase_errors": {},
+ "items": [
+  {
+   "id": "E-01",
+   "category": "E",
+   "title_ar": "Discover بمفتاح خاطئ: خطأ مقروء لا انهيار",
+   "prior_019": "PASS",
+   "method": "visual+log",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-disc-mock-wrongkey-after.png"
+   ],
+   "subchecks": [],
+   "note": "Discover بمفتاح خاطئ: خطأ مقروء لا انهيار — حسم بصري (mock رد 401)",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-02",
+   "category": "E",
+   "title_ar": "Discover بلا شبكة/مهلة: خطأ وزر قابل لإعادة المحاولة",
+   "prior_019": "PASS",
+   "method": "visual+log",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E02-mock-closed-20s.png",
+    "shots/cloud0110-E02-mock-drop-20s.png",
+    "shots/cloud0110-E02-mock-hang-10s.png",
+    "shots/cloud0110-E02-mock-hang-30s.png",
+    "shots/cloud0110-E02-mock-hang-60s.png"
+   ],
+   "subchecks": [],
+   "note": "Discover بلا شبكة (منفذ مغلق/drop/hang حتى 60s): أخطاء وزر إعادة محاولة — حسم بصري من اللقطات",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-03",
+   "category": "E",
+   "title_ar": "Discover يرجع 0 نموذج: لا تبقى قائمة قديمة مضللة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-disc-mock-zero-after.png"
+   ],
+   "subchecks": [],
+   "note": "Discover رجع 0 نموذج ولم تبقَ قائمة قديمة في الحالة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "E-04",
+   "category": "E",
+   "title_ar": "Discover يفشل بعد نجاح: القائمة القديمة موسومة كقديمة",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E04-after-fail.png"
+   ],
+   "subchecks": [
+    "models retained after 500"
+   ],
+   "note": "القائمة القديمة بقيت بعد فشل Discover الثاني (حالة)؛ وسمها كقديمة بصري — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-05",
+   "category": "E",
+   "title_ar": "رد /models مشوّه/غير JSON: خطأ آمن",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-disc-mock-badjson-after.png"
+   ],
+   "subchecks": [],
+   "note": "رد /models مشوّه: لا انهيار ولا نماذج وهمية؛ نص الخطأ بصري — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-06",
+   "category": "E",
+   "title_ar": "نموذج مختار حُذف من المزود: إرسال يعطي خطأ واضح",
+   "prior_019": "BLOCKED",
+   "method": "auto-log+visual-simulation",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E06-gone-error.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: post={'ts': '14:13:18', 'method': 'POST', 'path': '/ok/v1/chat/completions', 'model': 'mock-a', 'auth_present': True, 'auth_len': 25} alive=True post2={'ts': '14:13:35', 'method': 'POST', 'path': '/ok/v1/chat/completions', 'model': 'mock-a', 'auth_present': True, 'auth_len': 25}",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-07",
+   "category": "E",
+   "title_ar": "429/حد معدل أثناء Discover/إرسال يعرض retry-after",
+   "prior_019": "PASS",
+   "method": "visual+log",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-disc-mock-429-after.png"
+   ],
+   "subchecks": [],
+   "note": "429 أثناء Discover يعرض retry-after — حسم بصري (mock أرسل Retry-After: 7)",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-08",
+   "category": "E",
+   "title_ar": "Base URL بمسار /chat/completions زائد يُطبَّع",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-E08-sent.png",
+    "evidence/mock-requests.jsonl"
+   ],
+   "subchecks": [],
+   "note": "Base URL بمسار زائد طُبِّع: وصل POST /ok/v1/chat/completions مرة واحدة بلا مضاعفة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "E-09",
+   "category": "E",
+   "title_ar": "أسماء نماذج طويلة/Unicode لا تكسر البطاقة",
+   "prior_019": "PASS",
+   "method": "visual+log",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E09-long-unicode.png"
+   ],
+   "subchecks": [],
+   "note": "أسماء نماذج طويلة/Unicode لا تكسر البطاقة — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-10",
+   "category": "E",
+   "title_ar": "185+ نموذجًا لا تجمّد فتح Settings/Edit",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-many185.json",
+    "shots/cloud0110-disc-mock-many185-after.png"
+   ],
+   "subchecks": [],
+   "note": "Discover لـ185 نموذجًا اكتمل في 3.29s بلا تجميد (mock)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "E-11",
+   "category": "E",
+   "title_ar": "إغلاق Settings أثناء Discover ثم عودة النتيجة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-E11-reopened.png"
+   ],
+   "subchecks": [],
+   "note": "إغلاق Settings أثناء Discover ثم عودة النتيجة للحالة: ['mock-a', 'mock-b', 'mock-c']…",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "E-12",
+   "category": "E",
+   "title_ar": "حذف/إعادة ترتيب مزود أثناء Discover لا يلصق النتيجة بغيره",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E11-reopened.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: models=['mock-a', 'mock-b', 'mock-c', 'mock-long-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx', 'mock-md-ar', 'mock-slow-a', 'mock-slow-b', 'mock-unicode-نموذج'] others_changed=['mock-ok']",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "E-13",
+   "category": "E",
+   "title_ar": "أخطاء persist (قرص ممتلئ/صلاحية) ظاهرة للمستخدم",
+   "prior_019": "PASS",
+   "method": "visual+log",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-E13-after-close.png"
+   ],
+   "subchecks": [],
+   "note": "settings.json read-only أثناء الحفظ: ظهور خطأ persist — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-01",
+   "category": "F",
+   "title_ar": "مساحة ONYX-CODE-Preview-0.1 ظاهرة بالشريط",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "مساحة العمل ظاهرة بالشريط — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-02",
+   "category": "F",
+   "title_ar": "جلسة اهلا محفوظة تحت المساحة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "جلسة اهلا محفوظة تحت المساحة — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-03",
+   "category": "F",
+   "title_ar": "زر + لإضافة مساحة ظاهر",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F03-plus.png"
+   ],
+   "subchecks": [],
+   "note": "زر + لإضافة مساحة — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-04",
+   "category": "F",
+   "title_ar": "فتح منتقي مجلد Windows الأصلي",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F04-native-picker.png"
+   ],
+   "subchecks": [],
+   "note": "فتح منتقي مجلد Windows الأصلي — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-05",
+   "category": "F",
+   "title_ar": "إلغاء المنتقي لا يغير المساحة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-F05-after-cancel.png",
+    "evidence/settings-f05.json"
+   ],
+   "subchecks": [],
+   "note": "إلغاء المنتقي لم يغيّر المساحة في الحالة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "F-06",
+   "category": "F",
+   "title_ar": "اختيار مجلد يعتمده كمساحة نشطة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F06-after-enter.png",
+    "shots/cloud0110-F06-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-07",
+   "category": "F",
+   "title_ar": "الاعتماد يحدّث جلسة/ملفات/خدمات/terminal cwd معًا",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F06-after-enter.png",
+    "shots/cloud0110-F06-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-08",
+   "category": "F",
+   "title_ar": "مجلد عربي/مسافات في الاسم",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F06-after-enter.png",
+    "shots/cloud0110-F06-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: قيادة المنتقي الأصلي غير حاسمة last_workspace=D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-09",
+   "category": "F",
+   "title_ar": "مجلد على قرص آخر D:",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F09-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: اعتماد D: غير حاسم last_workspace=D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-10",
+   "category": "F",
+   "title_ar": "مسار UNC/شبكة",
+   "prior_019": "BLOCKED",
+   "method": "auto-state-simulation",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "evidence/f10-smb.txt",
+    "shots/cloud0110-F10-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: اعتماد UNC غير حاسم last_workspace=D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\results-raw\\ws-cloud0110 (محاكاة SMB محلية)",
+   "simulation": true,
+   "review_pending": true
+  },
+  {
+   "id": "F-11",
+   "category": "F",
+   "title_ar": "مجلد بلا صلاحية قراءة: خطأ واضح وبقاء الحالة",
+   "prior_019": "NOT_RUN (جزئي/جهاز)",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F11-after-enter.png",
+    "shots/cloud0110-F11-after-select.png"
+   ],
+   "subchecks": [],
+   "note": "مجلد ACL ممنوع لم يُعتمد والمساحة السابقة باقية (حالة)؛ وضوح رسالة الخطأ بصري — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-12",
+   "category": "F",
+   "title_ar": "مجلد محذوف بعد الاعتماد ثم إعادة تشغيل",
+   "prior_019": "بلا قرار نهائي",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F12-missing-workspace.png"
+   ],
+   "subchecks": [],
+   "note": "مجلد معتمد حُذف ثم إعادة تشغيل: التطبيق حي والجلسات لم تُفقد (حالة)؛ التحذير الصريح باسم المجلد بصري — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-13",
+   "category": "F",
+   "title_ar": "منتقي داخلي fallback عند فشل الأصلي",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F13-internal-picker.png"
+   ],
+   "subchecks": [],
+   "note": "منتقي داخلي fallback عند فشل الأصلي (env harness موسوم) — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-14",
+   "category": "F",
+   "title_ar": "تنقل Up/Enter/Cancel/Open this folder بالداخلي",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F13-internal-picker.png"
+   ],
+   "subchecks": [],
+   "note": "تنقل Up/Enter/Cancel/Open this folder بالداخلي — صفوف غير معايرة، حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-15",
+   "category": "F",
+   "title_ar": "Esc يغلق المنتقي الداخلي",
+   "prior_019": "PASS",
+   "method": "auto-diff",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F15-after-esc.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: إغلاق المنتقي بـEsc غير حاسم (فرق=0.0)",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-16",
+   "category": "F",
+   "title_ar": "المجلدات المخفية مستبعدة افتراضيًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F13-internal-picker.png"
+   ],
+   "subchecks": [],
+   "note": "مجلدات مخفية (dotfile + سمة Hidden) مستبعدة — حسم بصري من قائمة المنتقي",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-17",
+   "category": "F",
+   "title_ar": "قائمة مجلد ضخم محدودة ولا تجمّد الواجهة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-F17-huge-picker.png"
+   ],
+   "subchecks": [],
+   "note": "منتقي مجلد ضخم (1500 مجلد فرعي) فُتح؛ زمن الإقلاع+الفتح 29.35s — تحديد القائمة/عدم التجميد بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "F-18",
+   "category": "F",
+   "title_ar": "إعادة تشغيل تستعيد آخر مساحة معتمدة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-F18-restored.png",
+    "evidence/settings-f18.json"
+   ],
+   "subchecks": [],
+   "note": "إعادة تشغيل استعادت آخر مساحة معتمدة في الحالة واللقطة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-01",
+   "category": "M",
+   "title_ar": "Discover على tokenrouter الحالي ينجح",
+   "prior_019": "PASS",
+   "method": "preset-not-run",
+   "verdict": "NOT_RUN",
+   "evidence": [],
+   "subchecks": [],
+   "note": "Discover على tokenrouter الحقيقي يحتاج مفتاحًا حقيقيًا — ممنوع على السحابة؛ آلية Discover تُفحص بـmock موسوم (M-26/many185)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-02",
+   "category": "M",
+   "title_ar": "عدد النماذج 185 معروض بدقة",
+   "prior_019": "PASS",
+   "method": "preset-not-run",
+   "verdict": "NOT_RUN",
+   "evidence": [],
+   "subchecks": [],
+   "note": "عدد 185 على tokenrouter الحقيقي غير متاح بلا مفتاح؛ mock-many185 يفحص الآلية فقط",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-03",
+   "category": "M",
+   "title_ar": "زمن الاكتشاف معروض ms",
+   "prior_019": "PASS",
+   "method": "preset-not-run",
+   "verdict": "NOT_RUN",
+   "evidence": [],
+   "subchecks": [],
+   "note": "زمن اكتشاف المزود الحقيقي معروض ms — بصري على mock فقط في لقطات Discover، لا حسم",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-04",
+   "category": "M",
+   "title_ar": "قائمة النماذج تظهر داخل Edit",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M04-edit-many185.png"
+   ],
+   "subchecks": [],
+   "note": "قائمة النماذج داخل Edit — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-05",
+   "category": "M",
+   "title_ar": "شرح click to use / + separate provider",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M04-edit-many185.png"
+   ],
+   "subchecks": [],
+   "note": "شرح click to use / + separate provider — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-06",
+   "category": "M",
+   "title_ar": "زر + بجانب كل نموذج ظاهر",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M04-edit-many185.png"
+   ],
+   "subchecks": [],
+   "note": "زر + بجانب كل نموذج — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-07",
+   "category": "M",
+   "title_ar": "قائمة Settings قابلة للتمرير حتى آخر نموذج",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M07-M08-last-row.png"
+   ],
+   "subchecks": [],
+   "note": "تمرير Settings حتى آخر نموذج — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-08",
+   "category": "M",
+   "title_ar": "آخر صف غير مقصوص بصريًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M07-M08-last-row.png"
+   ],
+   "subchecks": [],
+   "note": "آخر صف غير مقصوص (آخر نموذج بالحالة mock-many-184) — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-09",
+   "category": "M",
+   "title_ar": "بحث/فلترة داخل 185 نموذجًا في Settings",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M09-settings-search.png"
+   ],
+   "subchecks": [],
+   "note": "بحث/فلترة داخل 185 في Settings — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-10",
+   "category": "M",
+   "title_ar": "النموذج الحالي مميز ومرئي دون تمرير",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M04-edit-many185.png"
+   ],
+   "subchecks": [],
+   "note": "النموذج الحالي مميز دون تمرير — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-11",
+   "category": "M",
+   "title_ar": "اختيار نموذج من Settings يغيّر pr.model",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M11-after-pick.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: نقر صف النموذج آليًا غير حاسم model=mock-a — معايرة من اللقطة",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-12",
+   "category": "M",
+   "title_ar": "اختيار Settings يحدّث شريحة Composer فورًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M12-chip-after.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: لم يُثبت اختيار Settings",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-13",
+   "category": "M",
+   "title_ar": "إرسال رسالة بعد تغيير النموذج من Settings",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M11-after-pick.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: لم يُثبت اختيار Settings",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-14",
+   "category": "M",
+   "title_ar": "قائمة Composer تعرض كل 185 نموذجًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M14-menu-top.png",
+    "shots/cloud0110-M14-menu-185-top.png",
+    "shots/cloud0110-M14-menu-185-end.png"
+   ],
+   "subchecks": [],
+   "note": "قائمة Composer بـ185 نموذجًا (mock) أعلى/نهاية — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-15",
+   "category": "M",
+   "title_ar": "قائمة Composer قابلة للتمرير ضمن الشاشة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M14-menu-top.png"
+   ],
+   "subchecks": [],
+   "note": "قائمة Composer قابلة للتمرير ضمن الشاشة — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-16",
+   "category": "M",
+   "title_ar": "بحث داخل قائمة Composer",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M16-menu-search.png"
+   ],
+   "subchecks": [],
+   "note": "بحث داخل قائمة Composer — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-17",
+   "category": "M",
+   "title_ar": "قسم Effort قابل للوصول بعد النماذج",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M14-menu-top.png"
+   ],
+   "subchecks": [],
+   "note": "قسم Effort بعد النماذج — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-18",
+   "category": "M",
+   "title_ar": "علامة النموذج الحالي في Composer صحيحة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M14-menu-top.png"
+   ],
+   "subchecks": [],
+   "note": "علامة النموذج الحالي في Composer — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-19",
+   "category": "M",
+   "title_ar": "اختيار نموذج Composer يربط هذه المحادثة فقط",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "evidence/m19-m20.json",
+    "shots/cloud0110-M19-after-pick.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: اختيار الصف آليًا غير حاسم (post={'ts': '14:03:16', 'method': 'POST', 'path': '/ok/v1/chat/completions', 'model': 'mock-a', 'auth_present': True, 'auth_len': 25}) — معايرة من اللقطة",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-20",
+   "category": "M",
+   "title_ar": "اختيار Composer لا يقلب المزود العالمي",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "evidence/m19-m20.json"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: لم يُثبت اختيار Composer أولًا",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-21",
+   "category": "M",
+   "title_ar": "زر + ينشئ مزودًا منفصلًا بنفس المفتاح",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-plus-copy.json",
+    "shots/cloud0110-M21-plus-copy.png"
+   ],
+   "subchecks": [],
+   "note": "زر + أنشأ مزودًا منفصلًا: mock-ok · mock-c",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-22",
+   "category": "M",
+   "title_ar": "تكرار + لنفس النموذج لا يصنع نسخًا مكررة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-plus-copy2.json"
+   ],
+   "subchecks": [],
+   "note": "تكرار + لنفس النموذج لم يصنع نسخة مكررة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-23",
+   "category": "M",
+   "title_ar": "اسم النسخة المنفصلة مقروء وغير مفرط الطول",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-plus-copy.json"
+   ],
+   "subchecks": [],
+   "note": "اسم النسخة مقروء وغير مفرط: 'mock-ok · mock-c'",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-24",
+   "category": "M",
+   "title_ar": "النسخة المنفصلة غير مفعّلة افتراضيًا",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-plus-copy.json"
+   ],
+   "subchecks": [],
+   "note": "النسخة المنفصلة غير مفعّلة افتراضيًا (النشط لم يتغير)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-25",
+   "category": "M",
+   "title_ar": "تفعيل نسخة منفصلة وإرسال بها",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M25-activated.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: تفعيل النسخة غير حاسم active=prov-1798035015314-00000-1e14 post=None",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-26",
+   "category": "M",
+   "title_ar": "Discover ثانٍ يحدّث القائمة والعدد",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-changing.json",
+    "shots/cloud0110-M26-second.png"
+   ],
+   "subchecks": [],
+   "note": "Discover ثانٍ حدّث القائمة 5 m26-a* إلى 7 m26-b* بلا بقايا",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-27",
+   "category": "M",
+   "title_ar": "Discover أثناء Discover آخر لا يفقد نتيجة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-M27-concurrent.png"
+   ],
+   "subchecks": [],
+   "note": "Discover متزامن: slow=8 changing=['m26-b1', 'm26-b2', 'm26-b3', 'm26-b4', 'm26-b5', 'm26-b6', 'm26-b7'] بلا فقد نتيجة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "M-28",
+   "category": "M",
+   "title_ar": "حالة testing… ظاهرة أثناء الاكتشاف",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M28-testing.png"
+   ],
+   "subchecks": [],
+   "note": "حالة testing… أثناء الاكتشاف — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-29",
+   "category": "M",
+   "title_ar": "اكتشاف مزود بلا نماذج سابقة يعرض رسالة إرشادية",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M29-no-models.png"
+   ],
+   "subchecks": [],
+   "note": "اكتشاف مزود بلا نماذج سابقة يعرض إرشادًا — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "M-30",
+   "category": "M",
+   "title_ar": "ترتيب النماذج ثابت/أبجدي وقابل للتنبؤ",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-many185.json"
+   ],
+   "subchecks": [],
+   "note": "185 نموذجًا بترتيب أبجدي ثابت في settings بعد Discover (mock موسوم)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "P-01",
+   "category": "P",
+   "title_ar": "حفظ مزود/جلسة 0.1.1 عند نسخ data-preview",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-seeded.json"
+   ],
+   "subchecks": [],
+   "note": "settings مزروعة (مزودون/جلسة) قُرئت كما هي عند أول إقلاع — نظير حفظ data-preview",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "P-02",
+   "category": "P",
+   "title_ar": "حقول Name/Base URL/Model في Edit",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P02-P03-edit-fields.png"
+   ],
+   "subchecks": [],
+   "note": "حقول Name/Base URL/Model في Edit — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-03",
+   "category": "P",
+   "title_ar": "API key مقنّع افتراضيًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P02-P03-edit-fields.png"
+   ],
+   "subchecks": [],
+   "note": "API key مقنّع افتراضيًا — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-04",
+   "category": "P",
+   "title_ar": "عين إظهار/إخفاء المفتاح تعمل وتعيد الإخفاء",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P04-eye-hide.png"
+   ],
+   "subchecks": [],
+   "note": "عين إظهار/إخفاء المفتاح (لقطتا show/hide، مفتاح وهمي) — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-05",
+   "category": "P",
+   "title_ar": "تعديل Name/Base/Model/Key ثم إغلاق وإعادة تشغيل يحفظ",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "FAIL",
+   "evidence": [
+    "evidence/settings-renamed.json"
+   ],
+   "subchecks": [],
+   "note": "التعديل لم يُحفظ بعد إعادة التشغيل",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "P-06",
+   "category": "P",
+   "title_ar": "Add provider ثم إغلاق/إعادة تشغيل يحفظ",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P06-add-provider-area.png"
+   ],
+   "subchecks": [],
+   "note": "Add provider ثم حفظ بعد إعادة تشغيل — زر غير معاير آليًا، حسم بصري/يدوي من اللقطة",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-07",
+   "category": "P",
+   "title_ar": "إعادة تسمية مزود لا تكسر ربط الجلسات",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "FAIL",
+   "evidence": [
+    "evidence/settings-renamed.json",
+    "shots/cloud0110-P07-renamed.png"
+   ],
+   "subchecks": [],
+   "note": "الاسم الجديد غير موجود بعد إعادة التشغيل",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "P-08",
+   "category": "P",
+   "title_ar": "أسماء مزودين مكررة مرفوضة/مميزة",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P08-duplicate-name.png"
+   ],
+   "subchecks": [],
+   "note": "لم يُحفظ اسم مكرر ثانٍ في الحالة؛ رسالة الرفض/التمييز بصرية — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-09",
+   "category": "P",
+   "title_ar": "حذف مزود يطلب تأكيدًا",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P09-delete-confirm.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: نقر الحذف/التأكيد آليًا غير حاسم — معايرة من اللقطة",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-10",
+   "category": "P",
+   "title_ar": "حذف آخر مزود يعطي رسالة بدل صمت",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P10-delete-last.png",
+    "shots/cloud0110-P10-after-delete-last.png"
+   ],
+   "subchecks": [],
+   "note": "حذف آخر مزود: المزودون بعده=1؛ رسالة بدل الصمت بصرية — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-11",
+   "category": "P",
+   "title_ar": "حذف المزود النشط يفعّل بديلًا متوقعًا",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P11-after-delete.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: الحذف لم يتم آليًا",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-12",
+   "category": "P",
+   "title_ar": "Activate يبدل النشط ويحفظ",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-M25-activated.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: زر Activate التقريبي غير حاسم — معايرة بصرية",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-13",
+   "category": "P",
+   "title_ar": "Base URL خاطئ/ناقص يُرفض برسالة قبل الحفظ/الاكتشاف",
+   "prior_019": "PASS",
+   "method": "auto-state+visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P13-bad-url.png"
+   ],
+   "subchecks": [],
+   "note": "Base URL الخاطئ لم يُحفظ؛ نص الرسالة بصري — حسم مراجع",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-14",
+   "category": "P",
+   "title_ar": "مفتاح فارغ: رسالة واضحة لا انهيار",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-P13-P14-edit-before.png"
+   ],
+   "subchecks": [],
+   "note": "مفتاح فارغ: لم يُفرَّغ آليًا حاسمًا (حقل مقنّع) — لقطة Edit وحسم بصري/يدوي",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "P-15",
+   "category": "P",
+   "title_ar": "المفتاح لا يظهر في اللقطات/السجلات/الأخطاء",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/p15-canary-scan.json"
+   ],
+   "subchecks": [],
+   "note": "canary الوهمي غائب عن كل نصوص الأدلة وسجل mock (auth_len فقط)؛ اللقطات بصرية",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "P-16",
+   "category": "P",
+   "title_ar": "نماذج مكتشفة تبقى بعد إعادة التشغيل",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-p16.json"
+   ],
+   "subchecks": [],
+   "note": "185 نموذجًا مكتشفًا بقوا بعد إعادة تشغيل بلا Discover جديد",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "R-01",
+   "category": "R",
+   "title_ar": "فقاعة مستخدم عربية بترتيب كلمات صحيح",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "فقاعة مستخدم عربية — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-02",
+   "category": "R",
+   "title_ar": "رد مساعد عربي Markdown بترتيب صحيح",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "رد مساعد عربي Markdown — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-03",
+   "category": "R",
+   "title_ar": "عربي مختلط ONYX 123 داخل فقاعة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "عربي مختلط ONYX 123 — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-04",
+   "category": "R",
+   "title_ar": "عنوان جلسة اهلا عربي بالشريط والرأس",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "عنوان اهلا بالشريط والرأس — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-05",
+   "category": "R",
+   "title_ar": "أول سطر رد مساعد غير مقصوص عند فاصل التبويبات",
+   "prior_019": "بلا قرار نهائي",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-R05-top-ar.png",
+    "shots/cloud0110-R05-top-en.png"
+   ],
+   "subchecks": [],
+   "note": "أول سطر رد عربي عند أعلى التمرير — حسم بصري؛ الإنجليزي في R05-top-en",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-06",
+   "category": "R",
+   "title_ar": "نقاط/أيقونات قائمة عربية بمحاذاة منطقية",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "نقاط قائمة عربية — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-07",
+   "category": "R",
+   "title_ar": "زر Quote قريب من محتواه العربي",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "زر Quote قرب المحتوى العربي — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-08",
+   "category": "R",
+   "title_ar": "كتابة عربية في Composer تظهر مشكّلة يمينًا",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-R08-composer-ar.png"
+   ],
+   "subchecks": [],
+   "note": "كتابة عربية مشكّلة يمينًا في Composer — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-09",
+   "category": "R",
+   "title_ar": "مؤشر caret عربي في موضعه البصري الصحيح",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-R09-caret-end.png"
+   ],
+   "subchecks": [],
+   "note": "مواضع caret عربي (left/right/home/end) — حسم بصري من 4 لقطات",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-10",
+   "category": "R",
+   "title_ar": "تحديد نص عربي بالفأرة/Shift يطابق المرئي",
+   "prior_019": "FAIL",
+   "method": "auto-clipboard",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/r10-clipboard.json",
+    "shots/cloud0110-R10-selected.png",
+    "shots/cloud0110-R10-mouse-selected.png"
+   ],
+   "subchecks": [],
+   "note": "نسخ/قص Shift = «نهاية» حرفيًا بعد sentinel، ونسخ ماوس = 'ية' جزء منطقي من النص",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "R-11",
+   "category": "R",
+   "title_ar": "حذف/Backspace عربي مختلط بإنجليزي وأرقام",
+   "prior_019": "PASS",
+   "method": "auto-clipboard",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/r11-clipboard.json",
+    "shots/cloud0110-R11-after-backspace.png"
+   ],
+   "subchecks": [],
+   "note": "Backspace عند نهاية نص مختلط حذف آخر حرف منطقي فقط",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "R-12",
+   "category": "R",
+   "title_ar": "أسطر عربية طويلة تلتف دون قص",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "أسطر عربية طويلة تلتف — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-13",
+   "category": "R",
+   "title_ar": "كود/مسارات LTR داخل عربي لا تنقلب",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "كود/مسارات LTR داخل عربي — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-14",
+   "category": "R",
+   "title_ar": "جدول/عناوين/روابط Markdown عربية",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-R14-md-ar.png",
+    "shots/cloud0110-R14-sent-md.png"
+   ],
+   "subchecks": [],
+   "note": "جدول/عناوين/رابط Markdown عربي — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "R-15",
+   "category": "R",
+   "title_ar": "نسخ نص عربي يلصق بترتيب منطقي",
+   "prior_019": "PASS",
+   "method": "auto-clipboard",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/r15-clipboard.json"
+   ],
+   "subchecks": [],
+   "note": "نسخ النص العربي المختلط كاملًا يلصق بترتيب منطقي حرفيًا",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "R-16",
+   "category": "R",
+   "title_ar": "واجهة عربية كاملة الاتجاه عند lang_ar",
+   "prior_019": "FAIL",
+   "method": "scope-fail",
+   "verdict": "FAIL",
+   "evidence": [
+    "shots/cloud0110-R16-lang-ar-home.png",
+    "shots/cloud0110-R16-lang-ar-menu.png"
+   ],
+   "subchecks": [],
+   "note": "يبقى FAIL نطاق: قلب RTL الكامل غير منفذ/قرار نطاق؛ لقطات lang_ar للمراجعة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "S-01",
+   "category": "S",
+   "title_ar": "فتح Settings من الشريط الجانبي",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "فتح Settings من الشريط — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-02",
+   "category": "S",
+   "title_ar": "تبويبات Settings الثمانية ظاهرة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "تبويبات Settings الثمانية — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-03",
+   "category": "S",
+   "title_ar": "تمييز تبويب Models النشط",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "تمييز تبويب Models النشط — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-04",
+   "category": "S",
+   "title_ar": "زر إغلاق X ظاهر أعلى يمين المودال",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "زر إغلاق X أعلى يمين المودال — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-05",
+   "category": "S",
+   "title_ar": "تعتيم الخلفية خلف المودال",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "تعتيم الخلفية خلف المودال — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-06",
+   "category": "S",
+   "title_ar": "النقر على X يغلق ويعيد التركيز للمحادثة",
+   "prior_019": "PASS",
+   "method": "auto-diff",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-S06-after-x.png"
+   ],
+   "subchecks": [],
+   "note": "النقر على X أغلق Settings (فرق صورة=12.33)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "S-07",
+   "category": "S",
+   "title_ar": "Esc يغلق Settings",
+   "prior_019": "PASS",
+   "method": "auto-diff",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-diff.json",
+    "shots/cloud0110-S07-after-esc.png"
+   ],
+   "subchecks": [],
+   "note": "Esc أغلق Settings (فرق صورة فتح=12.33 إغلاق=12.33)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "S-08",
+   "category": "S",
+   "title_ar": "النقر خارج المودال يغلق/لا يغلق بسلوك متوقع",
+   "prior_019": "PASS",
+   "method": "auto-diff",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-S08-outside-click.png"
+   ],
+   "subchecks": [],
+   "note": "النقر خارج المودال أغلقه (فرق صورة=12.41)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "S-09",
+   "category": "S",
+   "title_ar": "ارتفاع المودال متناسب مع محتوى Models",
+   "prior_019": "بلا قرار نهائي",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S09-tab-models.png",
+    "shots/cloud0110-S09-tab-account.png",
+    "shots/cloud0110-S09-tab-general.png",
+    "shots/cloud0110-S09-tab-models.png",
+    "shots/cloud0110-S09-tab-presets.png",
+    "shots/cloud0110-S09-tab-remote.png",
+    "shots/cloud0110-S09-tab-language.png",
+    "shots/cloud0110-S09-tab-services.png",
+    "shots/cloud0110-S09-tab-about.png"
+   ],
+   "subchecks": [],
+   "note": "ارتفاع المودال مقابل محتوى كل تبويب (8 لقطات S09-tab-*) — قرار بصري لكل تبويب",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-10",
+   "category": "S",
+   "title_ar": "مسافة شارة active عن اسم المزود",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "مسافة شارة active عن اسم المزود — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-11",
+   "category": "S",
+   "title_ar": "نص شرح Models واضح قبل الاكتشاف",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "نص شرح Models — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-12",
+   "category": "S",
+   "title_ar": "زر Add model provider ظاهر",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "زر Add model provider — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-13",
+   "category": "S",
+   "title_ar": "بطاقة المزود: الاسم والرابط والنموذج",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "بطاقة مزود: اسم/رابط/نموذج — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-14",
+   "category": "S",
+   "title_ar": "أزرار Edit/Discover/Delete على البطاقة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "أزرار Edit/Discover/Delete — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-15",
+   "category": "S",
+   "title_ar": "حالة active خضراء مميزة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S01-settings-open.png"
+   ],
+   "subchecks": [],
+   "note": "حالة active خضراء — حسم بصري",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-16",
+   "category": "S",
+   "title_ar": "Settings بالعربية عند lang_ar",
+   "prior_019": "FAIL",
+   "method": "scope-fail",
+   "verdict": "FAIL",
+   "evidence": [
+    "shots/cloud0110-S16-lang-ar-settings.png",
+    "shots/cloud0110-S16-lang-ar-models.png"
+   ],
+   "subchecks": [],
+   "note": "يبقى FAIL نطاق: تعريب Settings الكامل قرار عبد الله/ChatGPT؛ لقطات lang_ar للمراجعة ولا تُقلب PASS إلا بإثبات بصري كامل",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "S-17",
+   "category": "S",
+   "title_ar": "تنقل كيبورد Tab بين التبويبات والحقول",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S17-tab16.png"
+   ],
+   "subchecks": [],
+   "note": "تنقل Tab بين التبويبات والحقول (لقطات S17) — حسم بصري لحلقة التركيز",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-18",
+   "category": "S",
+   "title_ar": "Settings عند نافذة صغيرة/تكبير 125-150%",
+   "prior_019": "NOT_RUN (جزئي/جهاز)",
+   "method": "visual+dpi",
+   "verdict": "BLOCKED",
+   "evidence": [
+    "evidence/s18-dpi.json",
+    "shots/cloud0110-S18-small-settings.png"
+   ],
+   "subchecks": [],
+   "note": "نافذة صغيرة صُوِّرت، لكن تكبير registry لم يُطبَّق على جلسة الـrunner (DPI={'125': {'log_pixels_set': 120, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}, '150': {'log_pixels_set': 144, 'window_dpi': 96, 'rect': (-8, -8, 1928, 1040), 'screen': (1920, 1080)}, 'restored_backup': {'LogPixels': None, 'Win8DpiScaling': 0}, 'dpi_after_restore': 96}) — يحتاج logoff/جهازًا؛ لا PASS للتكبير",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-19",
+   "category": "S",
+   "title_ar": "تبويبات Account/General/Presets/Remote/Language/Services/About تفتح بلا كسر",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S09-tab-about.png"
+   ],
+   "subchecks": [],
+   "note": "تبويبات Account..About تفتح بلا كسر — حسم بصري من لقطات S09-tab-*",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "S-20",
+   "category": "S",
+   "title_ar": "رجوع لتبويب Models يحفظ حالة Edit المفتوحة",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-S20-back-models.png"
+   ],
+   "subchecks": [],
+   "note": "رجوع Models يحفظ حالة Edit — حسم بصري قبل/بعد",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-01",
+   "category": "ST",
+   "title_ar": "تثبيت portable بجانب الأصلي دون استبداله",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/preflight.json"
+   ],
+   "subchecks": [],
+   "note": "تخطيط portable: exe+cmd بلا مثبت، data-preview بجانب exe عبر الـlauncher (سحابة، لا جهاز)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-02",
+   "category": "ST",
+   "title_ar": "تشغيل التطبيق وبقاء العملية ~101MB WS",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/launch.json"
+   ],
+   "subchecks": [],
+   "note": "العملية حية بعد الإقلاع: {\"Id\":3820,\"WS_MB\":114.5,\"CPU_s\":4.25}",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-03",
+   "category": "ST",
+   "title_ar": "Direct متاح وقت الفحص 0.1.1-direct",
+   "prior_019": "PASS",
+   "method": "preset-not-run",
+   "verdict": "NOT_RUN",
+   "evidence": [],
+   "subchecks": [],
+   "note": "Direct خاص بجهاز عبد الله، لا وجود له على runner سحابي",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-04",
+   "category": "ST",
+   "title_ar": "بصمات ZIP/EXE موثقة",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/preflight.json"
+   ],
+   "subchecks": [],
+   "note": "بصمة EXE مطابقة 2045448e345e… (ZIP تُتحقق في الـworkflow قبل الفك)",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-05",
+   "category": "ST",
+   "title_ar": "مقارنة RAM/CPU عادلة ضد الأصلي بنفس الحمل",
+   "prior_019": "PASS",
+   "method": "preset-not-run",
+   "verdict": "NOT_RUN",
+   "evidence": [],
+   "subchecks": [],
+   "note": "مقارنة RAM/CPU ضد الأصلي تحتاج الأصلي على نفس الجهاز — غير موجود على السحابة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-06",
+   "category": "ST",
+   "title_ar": "إقلاع بارد زمنه مقاس",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/launch.json",
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "إقلاع بارد حتى ظهور النافذة 0.5s على runner سحابي",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-07",
+   "category": "ST",
+   "title_ar": "فتح Settings/Discover لا يجمد الواجهة",
+   "prior_019": "PASS",
+   "method": "auto-attempt",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-ST07-tab-during.png"
+   ],
+   "subchecks": [],
+   "note": "تنقل تبويبات أثناء Discover بطيء استجاب (لقطة عند 3.58s) — حسم بصري لعدم التجميد",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-08",
+   "category": "ST",
+   "title_ar": "إرسال/بث طويل ثم إيقاف لا يعلق",
+   "prior_019": "PASS",
+   "method": "auto-attempt",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-ST08-streaming.png",
+    "shots/cloud0110-ST08-after-stop.png"
+   ],
+   "subchecks": [],
+   "note": "بث بطيء ثم نقر موضع Stop؛ النافذة حية=True — حسم بصري للإيقاف الفعلي",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-09",
+   "category": "ST",
+   "title_ar": "إغلاق/إعادة فتح يستعيد جلسات ومزود ونماذج",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/settings-st09-before.json",
+    "shots/cloud0110-ST09-reopened.png"
+   ],
+   "subchecks": [],
+   "note": "إغلاق/إعادة فتح استعاد الجلسات والمزود النشط والنماذج المكتشفة",
+   "simulation": false,
+   "review_pending": false
+  },
+  {
+   "id": "ST-10",
+   "category": "ST",
+   "title_ar": "انهيار/قتل عملية أثناء حفظ لا يفسد البيانات",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "shots/cloud0110-ST10-after-kill.png"
+   ],
+   "subchecks": [],
+   "note": "قتل العملية قسرًا ثم إعادة تشغيل: البيانات سليمة وقابلة للقراءة (محاكاة قتل، لا انهيار طبيعي)",
+   "simulation": true,
+   "review_pending": false
+  },
+  {
+   "id": "ST-11",
+   "category": "ST",
+   "title_ar": "تعدد جلسات متوازية لا يخلط النماذج/الردود",
+   "prior_019": "PASS",
+   "method": "auto-attempt",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-ST11-session-a.png",
+    "shots/cloud0110-ST11-session-b.png"
+   ],
+   "subchecks": [],
+   "note": "غير محسوم آليًا: توازي جلستين بنموذجين مختلفين يحتاج تبديل نموذج لكل جلسة عبر UI غير المعاير — محاولة جزئية",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-12",
+   "category": "ST",
+   "title_ar": "روبوت/ماسكوت لا يحجب Composer أو القوائم",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png",
+    "shots/cloud0110-M14-menu-top.png"
+   ],
+   "subchecks": [],
+   "note": "الماسكوت لا يحجب Composer — حسم بصري (يُعاد مع قائمة نماذج مفتوحة)",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-13",
+   "category": "ST",
+   "title_ar": "صفوف أدوات done مقروءة بلا تشوه أيقونات",
+   "prior_019": "PASS",
+   "method": "visual",
+   "verdict": "NOT_RUN",
+   "evidence": [
+    "shots/cloud0110-00-home-ar.png"
+   ],
+   "subchecks": [],
+   "note": "صفوف أدوات/أيقونات — حسم بصري؛ لا صفوف أدوات مزروعة، قد يبقى غير محسوم",
+   "simulation": false,
+   "review_pending": true
+  },
+  {
+   "id": "ST-14",
+   "category": "ST",
+   "title_ar": "PARITY لا يُدّعى توأمًا: 0/425/31",
+   "prior_019": "PASS",
+   "method": "auto-state",
+   "verdict": "PASS",
+   "evidence": [
+    "evidence/preflight.json"
+   ],
+   "subchecks": [],
+   "note": "PARITY 0/425/31 منفصلة؛ Preview لا يُدّعى توأمًا في هذا التقرير",
+   "simulation": false,
+   "review_pending": false
+  }
+ ]
+}

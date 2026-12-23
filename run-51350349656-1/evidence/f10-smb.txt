@@ -1,0 +1,9 @@
+create rc=0
+
+Name          ScopeName Path                                                                              Description
+----          --------- ----                                                                              -----------
+onyx0110share *         D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\results-raw\unc-ws            
+
+
+
+

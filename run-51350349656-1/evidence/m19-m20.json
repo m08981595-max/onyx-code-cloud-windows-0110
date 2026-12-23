@@ -1,0 +1,5 @@
+{
+ "global_model_before": "mock-a",
+ "global_model_after": "mock-a",
+ "post_model": "mock-a"
+}

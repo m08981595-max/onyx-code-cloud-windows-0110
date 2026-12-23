@@ -1,0 +1,1026 @@
+{
+ "files": [
+  "results.json",
+  "harness.log",
+  "evidence/f10-smb.txt",
+  "evidence/launch.json",
+  "evidence/m19-m20.json",
+  "evidence/mock-requests.jsonl",
+  "evidence/p15-canary-scan.json",
+  "evidence/preflight.json",
+  "evidence/r10-clipboard.json",
+  "evidence/r11-clipboard.json",
+  "evidence/r15-clipboard.json",
+  "evidence/s18-dpi.json",
+  "evidence/settings-changing.json",
+  "evidence/settings-diff.json",
+  "evidence/settings-f05.json",
+  "evidence/settings-f18.json",
+  "evidence/settings-many185.json",
+  "evidence/settings-p16.json",
+  "evidence/settings-plus-copy.json",
+  "evidence/settings-plus-copy2.json",
+  "evidence/settings-renamed.json",
+  "evidence/settings-seeded.json",
+  "evidence/settings-st09-before.json"
+ ],
+ "shots": [
+  {
+   "shot": "cloud0110-00-home-ar.png",
+   "packed": "shots-b64/cloud0110-00-home-ar.jpg.b64",
+   "jpeg_bytes": 62824,
+   "b64_bytes": 84606,
+   "sha256_jpeg": "f34cfda1bbb51f96b201a2f1aef99a40504297a310c90144b0da0d14a46e379a"
+  },
+  {
+   "shot": "cloud0110-E02-mock-closed-20s.png",
+   "packed": "shots-b64/cloud0110-E02-mock-closed-20s.jpg.b64",
+   "jpeg_bytes": 56913,
+   "b64_bytes": 76643,
+   "sha256_jpeg": "b1c2129177d27419ea875f41fc2b55514cc49e60dc32a338073a4a15381d7640"
+  },
+  {
+   "shot": "cloud0110-E02-mock-closed-retry.png",
+   "packed": "shots-b64/cloud0110-E02-mock-closed-retry.jpg.b64",
+   "jpeg_bytes": 56314,
+   "b64_bytes": 75839,
+   "sha256_jpeg": "bf36ec0054297102c9e51352410dadb155ec914ae71710e590dfd7d364d44cfc"
+  },
+  {
+   "shot": "cloud0110-E02-mock-drop-20s.png",
+   "packed": "shots-b64/cloud0110-E02-mock-drop-20s.jpg.b64",
+   "jpeg_bytes": 57070,
+   "b64_bytes": 76857,
+   "sha256_jpeg": "03907684d6232df746966120e86c154aa80601c890ee85e810e6117fac067700"
+  },
+  {
+   "shot": "cloud0110-E02-mock-drop-retry.png",
+   "packed": "shots-b64/cloud0110-E02-mock-drop-retry.jpg.b64",
+   "jpeg_bytes": 57109,
+   "b64_bytes": 76910,
+   "sha256_jpeg": "f01f870dab3951faa122fac15ceeea80e513d786055c0191ae551d21536ec9fa"
+  },
+  {
+   "shot": "cloud0110-E02-mock-hang-10s.png",
+   "packed": "shots-b64/cloud0110-E02-mock-hang-10s.jpg.b64",
+   "jpeg_bytes": 56050,
+   "b64_bytes": 75484,
+   "sha256_jpeg": "a1030a82eb6bcd50c02dc60ad60ee67a07745f7eaecbae7fdef68f71098bea6c"
+  },
+  {
+   "shot": "cloud0110-E02-mock-hang-30s.png",
+   "packed": "shots-b64/cloud0110-E02-mock-hang-30s.jpg.b64",
+   "jpeg_bytes": 56634,
+   "b64_bytes": 76268,
+   "sha256_jpeg": "25ce8f867b48daae27e793370c85b89f064db19f53cec4f75e5e5de5071f9cc0"
+  },
+  {
+   "shot": "cloud0110-E02-mock-hang-60s.png",
+   "packed": "shots-b64/cloud0110-E02-mock-hang-60s.jpg.b64",
+   "jpeg_bytes": 56653,
+   "b64_bytes": 76296,
+   "sha256_jpeg": "5c7c83ae1695f3418720cd4205b91ce87695cfbeb3becebda93b5f7333264661"
+  },
+  {
+   "shot": "cloud0110-E02-mock-hang-retry.png",
+   "packed": "shots-b64/cloud0110-E02-mock-hang-retry.jpg.b64",
+   "jpeg_bytes": 56095,
+   "b64_bytes": 75544,
+   "sha256_jpeg": "c7e4bd8829bb4ce690328d54aa779988b471f8563c3541a00f52aeb449f440f8"
+  },
+  {
+   "shot": "cloud0110-E04-after-fail.png",
+   "packed": "shots-b64/cloud0110-E04-after-fail.jpg.b64",
+   "jpeg_bytes": 57452,
+   "b64_bytes": 77371,
+   "sha256_jpeg": "fe9af7e63cd808e1e1c4286021dd45f505c512c569e566c50b38a88a984c1201"
+  },
+  {
+   "shot": "cloud0110-E06-after-switch.png",
+   "packed": "shots-b64/cloud0110-E06-after-switch.jpg.b64",
+   "jpeg_bytes": 40111,
+   "b64_bytes": 54019,
+   "sha256_jpeg": "daebacee03d9b4961f9a08a0f021df2bfd8f5bb6c1b9dcd25313db6e3f4bb684"
+  },
+  {
+   "shot": "cloud0110-E06-gone-error.png",
+   "packed": "shots-b64/cloud0110-E06-gone-error.jpg.b64",
+   "jpeg_bytes": 39247,
+   "b64_bytes": 52856,
+   "sha256_jpeg": "916fc0b4199e32e77d085279b909f6e3ad2819c62477c229893222428dcaf333"
+  },
+  {
+   "shot": "cloud0110-E08-sent.png",
+   "packed": "shots-b64/cloud0110-E08-sent.jpg.b64",
+   "jpeg_bytes": 42885,
+   "b64_bytes": 57752,
+   "sha256_jpeg": "123293ee11b39c39f47669c94edc4edf625a02e10c025c5ba5715d21de6bdaef"
+  },
+  {
+   "shot": "cloud0110-E09-long-unicode.png",
+   "packed": "shots-b64/cloud0110-E09-long-unicode.jpg.b64",
+   "jpeg_bytes": 56676,
+   "b64_bytes": 76324,
+   "sha256_jpeg": "0becbfd90287039ebc3b54dc16703b93f206ec4cea7094889d83c77bb3696222"
+  },
+  {
+   "shot": "cloud0110-E11-closed-during.png",
+   "packed": "shots-b64/cloud0110-E11-closed-during.jpg.b64",
+   "jpeg_bytes": 46254,
+   "b64_bytes": 62289,
+   "sha256_jpeg": "a559d3be5cdef801d0017beb17f0e42f032f36b04db6be746489d65e99144686"
+  },
+  {
+   "shot": "cloud0110-E11-reopened.png",
+   "packed": "shots-b64/cloud0110-E11-reopened.jpg.b64",
+   "jpeg_bytes": 37366,
+   "b64_bytes": 50323,
+   "sha256_jpeg": "4ae26d0d8d93d84454393e677d05564018d8b780192239f66775fa4adb13eb75"
+  },
+  {
+   "shot": "cloud0110-E13-after-close.png",
+   "packed": "shots-b64/cloud0110-E13-after-close.jpg.b64",
+   "jpeg_bytes": 66208,
+   "b64_bytes": 89163,
+   "sha256_jpeg": "1eccb99a533065660c7a08cf60b3de4c9e73c2d8b9a1a5b46be2a78857764583"
+  },
+  {
+   "shot": "cloud0110-E13-readonly-settings.png",
+   "packed": "shots-b64/cloud0110-E13-readonly-settings.jpg.b64",
+   "jpeg_bytes": 58706,
+   "b64_bytes": 79059,
+   "sha256_jpeg": "14c62e58f65f6b89341f08ca5097d3eda5973c0a878f0c8bc874717ade5c5d58"
+  },
+  {
+   "shot": "cloud0110-F03-plus.png",
+   "packed": "shots-b64/cloud0110-F03-plus.jpg.b64",
+   "jpeg_bytes": 32992,
+   "b64_bytes": 44432,
+   "sha256_jpeg": "72de0efff16bc86bd673cd4f4ca3311dff0db08ef8fd4a82e764a2c58aab8e7d"
+  },
+  {
+   "shot": "cloud0110-F04-native-picker.png",
+   "packed": "shots-b64/cloud0110-F04-native-picker.jpg.b64",
+   "jpeg_bytes": 37551,
+   "b64_bytes": 50569,
+   "sha256_jpeg": "36ceeb68f093525db47f26aa3f2432e5d8bd8f4c746b99a770af5241d7117ec2"
+  },
+  {
+   "shot": "cloud0110-F05-after-cancel.png",
+   "packed": "shots-b64/cloud0110-F05-after-cancel.jpg.b64",
+   "jpeg_bytes": 32961,
+   "b64_bytes": 44388,
+   "sha256_jpeg": "e62cfef5028087c5c3c0bdfe9735f3b1e3bfd4dd008dcb7aff392a94e334ed1a"
+  },
+  {
+   "shot": "cloud0110-F06-after-enter.png",
+   "packed": "shots-b64/cloud0110-F06-after-enter.jpg.b64",
+   "jpeg_bytes": 32967,
+   "b64_bytes": 44396,
+   "sha256_jpeg": "359e3bdfabc9d1ede58442505199a3f9c25577def2642f068e426795ddf6dc5e"
+  },
+  {
+   "shot": "cloud0110-F06-after-select.png",
+   "packed": "shots-b64/cloud0110-F06-after-select.jpg.b64",
+   "jpeg_bytes": 32978,
+   "b64_bytes": 44412,
+   "sha256_jpeg": "e1b4e79045e8723b8f81af7324eea8942c0bdb11d1b92fc4e5b91ad68cead6f2"
+  },
+  {
+   "shot": "cloud0110-F06-path-typed.png",
+   "packed": "shots-b64/cloud0110-F06-path-typed.jpg.b64",
+   "jpeg_bytes": 32979,
+   "b64_bytes": 44412,
+   "sha256_jpeg": "a5e8941e6cd45b8c152df3d85c3058e43481c3b10a13e68dc4d43d63b6d558e3"
+  },
+  {
+   "shot": "cloud0110-F06-picker.png",
+   "packed": "shots-b64/cloud0110-F06-picker.jpg.b64",
+   "jpeg_bytes": 33017,
+   "b64_bytes": 44465,
+   "sha256_jpeg": "d0da69cebef9673c2c57eae67360a1c3e68715d84feb2d08a04b0ccefbee211f"
+  },
+  {
+   "shot": "cloud0110-F09-after-enter.png",
+   "packed": "shots-b64/cloud0110-F09-after-enter.jpg.b64",
+   "jpeg_bytes": 38416,
+   "b64_bytes": 51737,
+   "sha256_jpeg": "63d3cf1671ba211a3632f2b3c115cd9a43f4bc602fa29b17a3762723bc68d3ed"
+  },
+  {
+   "shot": "cloud0110-F09-after-select.png",
+   "packed": "shots-b64/cloud0110-F09-after-select.jpg.b64",
+   "jpeg_bytes": 33060,
+   "b64_bytes": 44521,
+   "sha256_jpeg": "14146c8f1e2b83633f917f8aa063e016c1d03e990dc3f234e35ac0eab3b5f17e"
+  },
+  {
+   "shot": "cloud0110-F09-path-typed.png",
+   "packed": "shots-b64/cloud0110-F09-path-typed.jpg.b64",
+   "jpeg_bytes": 38087,
+   "b64_bytes": 51292,
+   "sha256_jpeg": "d735c5e88996a9a11e1af5a4d35b2fdeacdd91828be2fcc7daf8d40e46f09cc2"
+  },
+  {
+   "shot": "cloud0110-F09-picker.png",
+   "packed": "shots-b64/cloud0110-F09-picker.jpg.b64",
+   "jpeg_bytes": 37582,
+   "b64_bytes": 50614,
+   "sha256_jpeg": "f157d79e79985eaa91b0b8db33549a1693967cf54fb06144a644ccdb3cefb04a"
+  },
+  {
+   "shot": "cloud0110-F10-after-enter.png",
+   "packed": "shots-b64/cloud0110-F10-after-enter.jpg.b64",
+   "jpeg_bytes": 38290,
+   "b64_bytes": 51567,
+   "sha256_jpeg": "158a7b8bd529bda2957b2fe78038933eaf97b82d5591d13241f470b44c9fafc0"
+  },
+  {
+   "shot": "cloud0110-F10-after-select.png",
+   "packed": "shots-b64/cloud0110-F10-after-select.jpg.b64",
+   "jpeg_bytes": 33060,
+   "b64_bytes": 44521,
+   "sha256_jpeg": "14146c8f1e2b83633f917f8aa063e016c1d03e990dc3f234e35ac0eab3b5f17e"
+  },
+  {
+   "shot": "cloud0110-F10-path-typed.png",
+   "packed": "shots-b64/cloud0110-F10-path-typed.jpg.b64",
+   "jpeg_bytes": 38736,
+   "b64_bytes": 52165,
+   "sha256_jpeg": "58f032d6b063fb518867a4b407a03a720bdec5725c968ecf2ed551e245f249c3"
+  },
+  {
+   "shot": "cloud0110-F10-picker.png",
+   "packed": "shots-b64/cloud0110-F10-picker.jpg.b64",
+   "jpeg_bytes": 33060,
+   "b64_bytes": 44521,
+   "sha256_jpeg": "14146c8f1e2b83633f917f8aa063e016c1d03e990dc3f234e35ac0eab3b5f17e"
+  },
+  {
+   "shot": "cloud0110-F11-after-enter.png",
+   "packed": "shots-b64/cloud0110-F11-after-enter.jpg.b64",
+   "jpeg_bytes": 39384,
+   "b64_bytes": 53038,
+   "sha256_jpeg": "8dca4c592cf922d56d7172bace9780454842f026f904e8ab8d94185b8669526b"
+  },
+  {
+   "shot": "cloud0110-F11-after-select.png",
+   "packed": "shots-b64/cloud0110-F11-after-select.jpg.b64",
+   "jpeg_bytes": 33066,
+   "b64_bytes": 44529,
+   "sha256_jpeg": "867fa30c937f01a2a61dbb77ad80b2982f26d2687583c04cb96c130bb101c9ef"
+  },
+  {
+   "shot": "cloud0110-F11-path-typed.png",
+   "packed": "shots-b64/cloud0110-F11-path-typed.jpg.b64",
+   "jpeg_bytes": 40037,
+   "b64_bytes": 53918,
+   "sha256_jpeg": "c33bedd1b625abeb0fb2469df4827963db9b1afa51fb103a1b1a2a4bf0da75a3"
+  },
+  {
+   "shot": "cloud0110-F11-picker.png",
+   "packed": "shots-b64/cloud0110-F11-picker.jpg.b64",
+   "jpeg_bytes": 33066,
+   "b64_bytes": 44529,
+   "sha256_jpeg": "867fa30c937f01a2a61dbb77ad80b2982f26d2687583c04cb96c130bb101c9ef"
+  },
+  {
+   "shot": "cloud0110-F12-missing-workspace.png",
+   "packed": "shots-b64/cloud0110-F12-missing-workspace.jpg.b64",
+   "jpeg_bytes": 33060,
+   "b64_bytes": 44521,
+   "sha256_jpeg": "1fe7faa4682bac11e769ae7b842f1e5dd73eb3b2696ec2ec11d214c93f638081"
+  },
+  {
+   "shot": "cloud0110-F13-internal-picker.png",
+   "packed": "shots-b64/cloud0110-F13-internal-picker.jpg.b64",
+   "jpeg_bytes": 33066,
+   "b64_bytes": 44529,
+   "sha256_jpeg": "867fa30c937f01a2a61dbb77ad80b2982f26d2687583c04cb96c130bb101c9ef"
+  },
+  {
+   "shot": "cloud0110-F15-after-esc.png",
+   "packed": "shots-b64/cloud0110-F15-after-esc.jpg.b64",
+   "jpeg_bytes": 33066,
+   "b64_bytes": 44529,
+   "sha256_jpeg": "867fa30c937f01a2a61dbb77ad80b2982f26d2687583c04cb96c130bb101c9ef"
+  },
+  {
+   "shot": "cloud0110-F17-huge-picker.png",
+   "packed": "shots-b64/cloud0110-F17-huge-picker.jpg.b64",
+   "jpeg_bytes": 33055,
+   "b64_bytes": 44517,
+   "sha256_jpeg": "cfb432a57c6f4c7d51985906cc4a2de137a29246880c8602d1da47b18dbf2d96"
+  },
+  {
+   "shot": "cloud0110-F18-restored.png",
+   "packed": "shots-b64/cloud0110-F18-restored.jpg.b64",
+   "jpeg_bytes": 33060,
+   "b64_bytes": 44521,
+   "sha256_jpeg": "1fe7faa4682bac11e769ae7b842f1e5dd73eb3b2696ec2ec11d214c93f638081"
+  },
+  {
+   "shot": "cloud0110-M04-edit-many185.png",
+   "packed": "shots-b64/cloud0110-M04-edit-many185.jpg.b64",
+   "jpeg_bytes": 57171,
+   "b64_bytes": 76991,
+   "sha256_jpeg": "d8184ee5fdd62aacfa4a352f607c4df995a3cce869503699d2bd46a405d26245"
+  },
+  {
+   "shot": "cloud0110-M07-M08-last-row.png",
+   "packed": "shots-b64/cloud0110-M07-M08-last-row.jpg.b64",
+   "jpeg_bytes": 56984,
+   "b64_bytes": 76740,
+   "sha256_jpeg": "b957144e0d4e1c41b2a83a2dadc4bbd992cf4f072155cfc84fc1ed25914565c9"
+  },
+  {
+   "shot": "cloud0110-M09-settings-search.png",
+   "packed": "shots-b64/cloud0110-M09-settings-search.jpg.b64",
+   "jpeg_bytes": 57144,
+   "b64_bytes": 76954,
+   "sha256_jpeg": "f1aff2d3e56d947c77bb6dc46efc011ed575b7093335a0b10a22905570fa6730"
+  },
+  {
+   "shot": "cloud0110-M11-after-pick.png",
+   "packed": "shots-b64/cloud0110-M11-after-pick.jpg.b64",
+   "jpeg_bytes": 50251,
+   "b64_bytes": 67675,
+   "sha256_jpeg": "768f686aa82e7b080e7daeda12a4d3e50448c7523fea56a1df44c3088b285211"
+  },
+  {
+   "shot": "cloud0110-M11-edit-models.png",
+   "packed": "shots-b64/cloud0110-M11-edit-models.jpg.b64",
+   "jpeg_bytes": 50269,
+   "b64_bytes": 67699,
+   "sha256_jpeg": "d5e888dfe9af608a50cc23ae5af7d247b19325e6d437bb7809b7cbe2107e67f5"
+  },
+  {
+   "shot": "cloud0110-M12-chip-after.png",
+   "packed": "shots-b64/cloud0110-M12-chip-after.jpg.b64",
+   "jpeg_bytes": 46472,
+   "b64_bytes": 62584,
+   "sha256_jpeg": "805147c7f5ebfda1491ff6a794a5cbcde6369ca3c3edbb46dde473fefec48187"
+  },
+  {
+   "shot": "cloud0110-M14-menu-185-end.png",
+   "packed": "shots-b64/cloud0110-M14-menu-185-end.jpg.b64",
+   "jpeg_bytes": 47145,
+   "b64_bytes": 63489,
+   "sha256_jpeg": "9d0ce8ae3d710a04837a7cfa8f1693def1d9ecb0b68486d3c790447ec09a15c9"
+  },
+  {
+   "shot": "cloud0110-M14-menu-185-top.png",
+   "packed": "shots-b64/cloud0110-M14-menu-185-top.jpg.b64",
+   "jpeg_bytes": 49038,
+   "b64_bytes": 66038,
+   "sha256_jpeg": "2e5de9ff8a19044fabda8d2366682eb2a2f565e15b9ffa1adb02d1326bc9fa98"
+  },
+  {
+   "shot": "cloud0110-M14-menu-top.png",
+   "packed": "shots-b64/cloud0110-M14-menu-top.jpg.b64",
+   "jpeg_bytes": 62983,
+   "b64_bytes": 84820,
+   "sha256_jpeg": "daf7dd07ea430f85fd8d4353b3d739aae7caf3dfd763f492ca9972ac92ac2ca8"
+  },
+  {
+   "shot": "cloud0110-M16-menu-search.png",
+   "packed": "shots-b64/cloud0110-M16-menu-search.jpg.b64",
+   "jpeg_bytes": 62773,
+   "b64_bytes": 84537,
+   "sha256_jpeg": "68ab66ecbeb050e8d2048f7c508332a3519aa59d44c77d7ac4e122b356159931"
+  },
+  {
+   "shot": "cloud0110-M19-after-pick.png",
+   "packed": "shots-b64/cloud0110-M19-after-pick.jpg.b64",
+   "jpeg_bytes": 62487,
+   "b64_bytes": 84150,
+   "sha256_jpeg": "d447a80ce7021f080743423f1796a795d27a11de89bade152e7bda565a3adc53"
+  },
+  {
+   "shot": "cloud0110-M19-sent.png",
+   "packed": "shots-b64/cloud0110-M19-sent.jpg.b64",
+   "jpeg_bytes": 49212,
+   "b64_bytes": 66273,
+   "sha256_jpeg": "b1f9297dea5e1b248a4ae5a5306e1c48856c34a1fb35e98244e600ece0ca6780"
+  },
+  {
+   "shot": "cloud0110-M21-plus-copy.png",
+   "packed": "shots-b64/cloud0110-M21-plus-copy.jpg.b64",
+   "jpeg_bytes": 50213,
+   "b64_bytes": 67622,
+   "sha256_jpeg": "5a4e02c0287f3d1b6925fe65eb3de0fbfdddfc0c6dd42a8e6905d79559e66836"
+  },
+  {
+   "shot": "cloud0110-M25-activated.png",
+   "packed": "shots-b64/cloud0110-M25-activated.jpg.b64",
+   "jpeg_bytes": 56623,
+   "b64_bytes": 76255,
+   "sha256_jpeg": "d2da0c12f061a457718bc614c3c7079afc87d35426024dc9a0af700f45488552"
+  },
+  {
+   "shot": "cloud0110-M25-settings.png",
+   "packed": "shots-b64/cloud0110-M25-settings.jpg.b64",
+   "jpeg_bytes": 56650,
+   "b64_bytes": 76292,
+   "sha256_jpeg": "9ce1e564396f8523b24337ebf373eeb14da2d6adcfa86d6ddb77d041d4c86f17"
+  },
+  {
+   "shot": "cloud0110-M26-second.png",
+   "packed": "shots-b64/cloud0110-M26-second.jpg.b64",
+   "jpeg_bytes": 57002,
+   "b64_bytes": 76765,
+   "sha256_jpeg": "0a6ddf87aba077f102d9af3c72994d863b12963bbb7351c3781cfb97e7281384"
+  },
+  {
+   "shot": "cloud0110-M27-concurrent.png",
+   "packed": "shots-b64/cloud0110-M27-concurrent.jpg.b64",
+   "jpeg_bytes": 56262,
+   "b64_bytes": 75767,
+   "sha256_jpeg": "7184518f49fb2a0c50419e1d39d0240350985fcc6151641c8561252e685a86d1"
+  },
+  {
+   "shot": "cloud0110-M28-testing.png",
+   "packed": "shots-b64/cloud0110-M28-testing.jpg.b64",
+   "jpeg_bytes": 56147,
+   "b64_bytes": 75613,
+   "sha256_jpeg": "5e6d641687b5b61f58ffde0096971ac46ebcaa1691f324975fd65ead3468ad4d"
+  },
+  {
+   "shot": "cloud0110-M29-no-models.png",
+   "packed": "shots-b64/cloud0110-M29-no-models.jpg.b64",
+   "jpeg_bytes": 56674,
+   "b64_bytes": 76324,
+   "sha256_jpeg": "1c71254c2d446376f45dd523cdefa42d558ad64a6e3d14c8baeefaf24e0484f9"
+  },
+  {
+   "shot": "cloud0110-P02-P03-edit-fields.png",
+   "packed": "shots-b64/cloud0110-P02-P03-edit-fields.jpg.b64",
+   "jpeg_bytes": 50224,
+   "b64_bytes": 67638,
+   "sha256_jpeg": "922c4bcbd8deb04a018fb9e6bd4465053af3e9d731262b34dccc2d723f525915"
+  },
+  {
+   "shot": "cloud0110-P04-eye-hide.png",
+   "packed": "shots-b64/cloud0110-P04-eye-hide.jpg.b64",
+   "jpeg_bytes": 50445,
+   "b64_bytes": 67933,
+   "sha256_jpeg": "c467d66c3855d90ebb08c45d0b550531238458aae04df0ab9731bb140b49714e"
+  },
+  {
+   "shot": "cloud0110-P04-eye-show.png",
+   "packed": "shots-b64/cloud0110-P04-eye-show.jpg.b64",
+   "jpeg_bytes": 50624,
+   "b64_bytes": 68175,
+   "sha256_jpeg": "fe99399ee8ca4b64d8bc757e46285f5a49909e683a1a851d0d0bb2f4dd9e7cad"
+  },
+  {
+   "shot": "cloud0110-P06-add-provider-area.png",
+   "packed": "shots-b64/cloud0110-P06-add-provider-area.jpg.b64",
+   "jpeg_bytes": 57421,
+   "b64_bytes": 77330,
+   "sha256_jpeg": "92f32034230f3e90a9d79b5fcd2c7bc11b3af3de5ed88ef619c3a94a577316b3"
+  },
+  {
+   "shot": "cloud0110-P07-renamed.png",
+   "packed": "shots-b64/cloud0110-P07-renamed.jpg.b64",
+   "jpeg_bytes": 56552,
+   "b64_bytes": 76159,
+   "sha256_jpeg": "7e4b98323b180c66e0da3d046a8d14aa3464bd86e3e8bcc5de6790c4605aa99b"
+  },
+  {
+   "shot": "cloud0110-P08-duplicate-name.png",
+   "packed": "shots-b64/cloud0110-P08-duplicate-name.jpg.b64",
+   "jpeg_bytes": 54398,
+   "b64_bytes": 73258,
+   "sha256_jpeg": "5217195771924ba589527bebb4a7e8acac9d3b10e5d188bcae6341096f18eedc"
+  },
+  {
+   "shot": "cloud0110-P09-delete-confirm.png",
+   "packed": "shots-b64/cloud0110-P09-delete-confirm.jpg.b64",
+   "jpeg_bytes": 56957,
+   "b64_bytes": 76704,
+   "sha256_jpeg": "7e8fa7586928ab1aa506c608df93dd56c1a23f0857ed12b76e0fdc44f08a8f49"
+  },
+  {
+   "shot": "cloud0110-P10-after-delete-last.png",
+   "packed": "shots-b64/cloud0110-P10-after-delete-last.jpg.b64",
+   "jpeg_bytes": 42367,
+   "b64_bytes": 57057,
+   "sha256_jpeg": "7630900abf6633df751d53903333e3518ce313f430533a8ac9a633ed6b59eb9a"
+  },
+  {
+   "shot": "cloud0110-P10-delete-last.png",
+   "packed": "shots-b64/cloud0110-P10-delete-last.jpg.b64",
+   "jpeg_bytes": 42344,
+   "b64_bytes": 57025,
+   "sha256_jpeg": "4c72480e472d0078e94f64d2cca3542140f1b3bb67534bdfd4fd4483e11aef74"
+  },
+  {
+   "shot": "cloud0110-P10-single-provider.png",
+   "packed": "shots-b64/cloud0110-P10-single-provider.jpg.b64",
+   "jpeg_bytes": 40777,
+   "b64_bytes": 54916,
+   "sha256_jpeg": "d0d2e254d4e2465b7066a81bc493f3737ccec826bea38a26f9f3773c1efceaaa"
+  },
+  {
+   "shot": "cloud0110-P11-after-delete.png",
+   "packed": "shots-b64/cloud0110-P11-after-delete.jpg.b64",
+   "jpeg_bytes": 56939,
+   "b64_bytes": 76680,
+   "sha256_jpeg": "93f51e17dab959fb79ad721d79dee5c6f63042f689b1ab7f7c360f3f88d9d31c"
+  },
+  {
+   "shot": "cloud0110-P11-before-delete-active.png",
+   "packed": "shots-b64/cloud0110-P11-before-delete-active.jpg.b64",
+   "jpeg_bytes": 56614,
+   "b64_bytes": 76243,
+   "sha256_jpeg": "87750300e03d313c85a31866d9d2540d2c7bda7cbacd85b9653b5297a77760f1"
+  },
+  {
+   "shot": "cloud0110-P13-P14-edit-before.png",
+   "packed": "shots-b64/cloud0110-P13-P14-edit-before.jpg.b64",
+   "jpeg_bytes": 56806,
+   "b64_bytes": 76502,
+   "sha256_jpeg": "7373625f09e9538583c435cb9d13ec7d979b66f50afbb88ce5976f8703db6e09"
+  },
+  {
+   "shot": "cloud0110-P13-bad-url.png",
+   "packed": "shots-b64/cloud0110-P13-bad-url.jpg.b64",
+   "jpeg_bytes": 56726,
+   "b64_bytes": 76393,
+   "sha256_jpeg": "e3a7010701a75388bcb572672a642ebb06fdf69d5093a6392f54621a7ba5e0f8"
+  },
+  {
+   "shot": "cloud0110-R05-top-ar.png",
+   "packed": "shots-b64/cloud0110-R05-top-ar.jpg.b64",
+   "jpeg_bytes": 64250,
+   "b64_bytes": 86525,
+   "sha256_jpeg": "9668b849f0dc4f3c7a4f20bab88e18443f9a3a51f4825c383c85a0e2dc099e3b"
+  },
+  {
+   "shot": "cloud0110-R05-top-en.png",
+   "packed": "shots-b64/cloud0110-R05-top-en.jpg.b64",
+   "jpeg_bytes": 51848,
+   "b64_bytes": 69824,
+   "sha256_jpeg": "67a7c61da30e66a5c2ea0825ee9effe3962cd24728a54cbfb4e6c8a8de83bf6b"
+  },
+  {
+   "shot": "cloud0110-R08-composer-ar.png",
+   "packed": "shots-b64/cloud0110-R08-composer-ar.jpg.b64",
+   "jpeg_bytes": 63249,
+   "b64_bytes": 85176,
+   "sha256_jpeg": "8e083a7d4618811c344c95342dc825f9886cfb6b188ef04b34ae858d5a1d6416"
+  },
+  {
+   "shot": "cloud0110-R09-caret-end.png",
+   "packed": "shots-b64/cloud0110-R09-caret-end.jpg.b64",
+   "jpeg_bytes": 63242,
+   "b64_bytes": 85168,
+   "sha256_jpeg": "1c6a9060a575c7a97f8d908f9c7130ee2d0d89562c9ee64785ca5389a46636d6"
+  },
+  {
+   "shot": "cloud0110-R09-caret-home.png",
+   "packed": "shots-b64/cloud0110-R09-caret-home.jpg.b64",
+   "jpeg_bytes": 63245,
+   "b64_bytes": 85172,
+   "sha256_jpeg": "14b6535b21863158fa549e25b39d69c48223443ad1ab39123fbed5b013b22acc"
+  },
+  {
+   "shot": "cloud0110-R09-caret-left1.png",
+   "packed": "shots-b64/cloud0110-R09-caret-left1.jpg.b64",
+   "jpeg_bytes": 63236,
+   "b64_bytes": 85160,
+   "sha256_jpeg": "cdf30184b33bcb3d5fc41ea45e7bbc75ffb028681f409b7cc86a2a4d5c12a66d"
+  },
+  {
+   "shot": "cloud0110-R09-caret-right1.png",
+   "packed": "shots-b64/cloud0110-R09-caret-right1.jpg.b64",
+   "jpeg_bytes": 63219,
+   "b64_bytes": 85135,
+   "sha256_jpeg": "05ada53f4227a9f3e64abca6d1bfeb4939d41823d39ddc2e9e480587d38584e7"
+  },
+  {
+   "shot": "cloud0110-R10-after-cut.png",
+   "packed": "shots-b64/cloud0110-R10-after-cut.jpg.b64",
+   "jpeg_bytes": 63139,
+   "b64_bytes": 85030,
+   "sha256_jpeg": "019ba6f73e2e66f25a8fbc8167f0ea9855f41f2a6e347014a39ca4d3ddecce6f"
+  },
+  {
+   "shot": "cloud0110-R10-mouse-selected.png",
+   "packed": "shots-b64/cloud0110-R10-mouse-selected.jpg.b64",
+   "jpeg_bytes": 63234,
+   "b64_bytes": 85156,
+   "sha256_jpeg": "f83bbe89068670a7531ab3ce36f893ed0f1fe83d355e24f63c144f071b852636"
+  },
+  {
+   "shot": "cloud0110-R10-selected.png",
+   "packed": "shots-b64/cloud0110-R10-selected.jpg.b64",
+   "jpeg_bytes": 63205,
+   "b64_bytes": 85119,
+   "sha256_jpeg": "12cd77142ea2313f770ff89408f32deb02e68155cb26ea45e6894ba88aa3f617"
+  },
+  {
+   "shot": "cloud0110-R11-after-backspace.png",
+   "packed": "shots-b64/cloud0110-R11-after-backspace.jpg.b64",
+   "jpeg_bytes": 62673,
+   "b64_bytes": 84400,
+   "sha256_jpeg": "c4ac2db3610ebf955b91b7723b74f7c71ad9d31c44e10b0216552c4289633282"
+  },
+  {
+   "shot": "cloud0110-R14-md-ar.png",
+   "packed": "shots-b64/cloud0110-R14-md-ar.jpg.b64",
+   "jpeg_bytes": 62806,
+   "b64_bytes": 84582,
+   "sha256_jpeg": "feb0970f86ab595230cf2c967a197c76d8524e1b9f975623e4f983a9719649d2"
+  },
+  {
+   "shot": "cloud0110-R14-sent-md.png",
+   "packed": "shots-b64/cloud0110-R14-sent-md.jpg.b64",
+   "jpeg_bytes": 39318,
+   "b64_bytes": 52949,
+   "sha256_jpeg": "696e0c175a266ce2cbb820ce3cf6f8eebff88842c71462babcd8b5d2bc6a6c47"
+  },
+  {
+   "shot": "cloud0110-R16-lang-ar-home.png",
+   "packed": "shots-b64/cloud0110-R16-lang-ar-home.jpg.b64",
+   "jpeg_bytes": 24293,
+   "b64_bytes": 32716,
+   "sha256_jpeg": "4fe918c0d3d7433637e65bc51c93a100b69a5223d492b5ecb8d202425cc1accd"
+  },
+  {
+   "shot": "cloud0110-R16-lang-ar-menu.png",
+   "packed": "shots-b64/cloud0110-R16-lang-ar-menu.jpg.b64",
+   "jpeg_bytes": 24293,
+   "b64_bytes": 32716,
+   "sha256_jpeg": "4fe918c0d3d7433637e65bc51c93a100b69a5223d492b5ecb8d202425cc1accd"
+  },
+  {
+   "shot": "cloud0110-S-home-before.png",
+   "packed": "shots-b64/cloud0110-S-home-before.jpg.b64",
+   "jpeg_bytes": 62864,
+   "b64_bytes": 84659,
+   "sha256_jpeg": "687d95ae04109338e96229211e360bfae4367770ac895553f2e223dcae5e5ece"
+  },
+  {
+   "shot": "cloud0110-S01-settings-open.png",
+   "packed": "shots-b64/cloud0110-S01-settings-open.jpg.b64",
+   "jpeg_bytes": 58690,
+   "b64_bytes": 79039,
+   "sha256_jpeg": "b4d96b5d0ef3f05f7466fcac977f40a3abb21d056f88976c1813292fd00cb716"
+  },
+  {
+   "shot": "cloud0110-S06-after-x.png",
+   "packed": "shots-b64/cloud0110-S06-after-x.jpg.b64",
+   "jpeg_bytes": 62839,
+   "b64_bytes": 84626,
+   "sha256_jpeg": "815e08a823f27cb2ea5ca5a79de5be842d07a4c5b0b9cd38f8512e415031ec5e"
+  },
+  {
+   "shot": "cloud0110-S06-open.png",
+   "packed": "shots-b64/cloud0110-S06-open.jpg.b64",
+   "jpeg_bytes": 40592,
+   "b64_bytes": 54666,
+   "sha256_jpeg": "6766295a86000a866e0e66957742e2b59fb63c214084f6b33f7eb8eff43f5f30"
+  },
+  {
+   "shot": "cloud0110-S07-after-esc.png",
+   "packed": "shots-b64/cloud0110-S07-after-esc.jpg.b64",
+   "jpeg_bytes": 62826,
+   "b64_bytes": 84606,
+   "sha256_jpeg": "010093792f6f8c4f017ab8727c31ec6428737dd02747f2ed6cb580e311d2ae68"
+  },
+  {
+   "shot": "cloud0110-S08-open.png",
+   "packed": "shots-b64/cloud0110-S08-open.jpg.b64",
+   "jpeg_bytes": 40586,
+   "b64_bytes": 54658,
+   "sha256_jpeg": "7ecd0d9c0da637cf1a2d2c82fca9e857f973d83134b6bdb7728256a8414223c3"
+  },
+  {
+   "shot": "cloud0110-S08-outside-click.png",
+   "packed": "shots-b64/cloud0110-S08-outside-click.jpg.b64",
+   "jpeg_bytes": 63059,
+   "b64_bytes": 84921,
+   "sha256_jpeg": "709a91248a747e9f9547e6399804d018e38a5a94d5b5b16bd3a72ddeead6b704"
+  },
+  {
+   "shot": "cloud0110-S09-tab-about.png",
+   "packed": "shots-b64/cloud0110-S09-tab-about.jpg.b64",
+   "jpeg_bytes": 40594,
+   "b64_bytes": 54670,
+   "sha256_jpeg": "b8b395dac9554fb3933f0ab823a3630da2e6cacc3d80acf207d5d8bd7cecdaad"
+  },
+  {
+   "shot": "cloud0110-S09-tab-account.png",
+   "packed": "shots-b64/cloud0110-S09-tab-account.jpg.b64",
+   "jpeg_bytes": 42374,
+   "b64_bytes": 57065,
+   "sha256_jpeg": "e1c65a33cc160aa4d289d4fa3003cedbc6453e512f59c5a006266a3cbfe07166"
+  },
+  {
+   "shot": "cloud0110-S09-tab-general.png",
+   "packed": "shots-b64/cloud0110-S09-tab-general.jpg.b64",
+   "jpeg_bytes": 40679,
+   "b64_bytes": 54783,
+   "sha256_jpeg": "0dc84ac4dc0829690e9df8e3755a1d7968e2b43ab361391579fb34aaca3df0e7"
+  },
+  {
+   "shot": "cloud0110-S09-tab-language.png",
+   "packed": "shots-b64/cloud0110-S09-tab-language.jpg.b64",
+   "jpeg_bytes": 41958,
+   "b64_bytes": 56504,
+   "sha256_jpeg": "a297d65384af211c33ec334b9128e5250370ae44bade3a76071a0d70d46b8bca"
+  },
+  {
+   "shot": "cloud0110-S09-tab-models.png",
+   "packed": "shots-b64/cloud0110-S09-tab-models.jpg.b64",
+   "jpeg_bytes": 40701,
+   "b64_bytes": 54811,
+   "sha256_jpeg": "43338ff95282138591a6a41a06a6492a77647a9910e5df54b94aeab8b8128a95"
+  },
+  {
+   "shot": "cloud0110-S09-tab-presets.png",
+   "packed": "shots-b64/cloud0110-S09-tab-presets.jpg.b64",
+   "jpeg_bytes": 40703,
+   "b64_bytes": 54815,
+   "sha256_jpeg": "a0dd2ffd4fbc677675e647ec271f8c4986b443951fc42b81a4b5fbcecc3ce2ff"
+  },
+  {
+   "shot": "cloud0110-S09-tab-remote.png",
+   "packed": "shots-b64/cloud0110-S09-tab-remote.jpg.b64",
+   "jpeg_bytes": 42437,
+   "b64_bytes": 57150,
+   "sha256_jpeg": "83b9b7c5e2ce382c4ce7f7c33ace0a30b792004fbf27d21863605e4f2a7829f0"
+  },
+  {
+   "shot": "cloud0110-S09-tab-services.png",
+   "packed": "shots-b64/cloud0110-S09-tab-services.jpg.b64",
+   "jpeg_bytes": 58705,
+   "b64_bytes": 79059,
+   "sha256_jpeg": "a8eb74832130469130f11a77d8c2ea37ebdd62ea8c3b6aa6f01dcc782a27fc77"
+  },
+  {
+   "shot": "cloud0110-S16-lang-ar-models.png",
+   "packed": "shots-b64/cloud0110-S16-lang-ar-models.jpg.b64",
+   "jpeg_bytes": 24293,
+   "b64_bytes": 32716,
+   "sha256_jpeg": "4fe918c0d3d7433637e65bc51c93a100b69a5223d492b5ecb8d202425cc1accd"
+  },
+  {
+   "shot": "cloud0110-S16-lang-ar-settings.png",
+   "packed": "shots-b64/cloud0110-S16-lang-ar-settings.jpg.b64",
+   "jpeg_bytes": 24293,
+   "b64_bytes": 32716,
+   "sha256_jpeg": "4fe918c0d3d7433637e65bc51c93a100b69a5223d492b5ecb8d202425cc1accd"
+  },
+  {
+   "shot": "cloud0110-S17-tab1.png",
+   "packed": "shots-b64/cloud0110-S17-tab1.jpg.b64",
+   "jpeg_bytes": 62825,
+   "b64_bytes": 84606,
+   "sha256_jpeg": "e81d16c5a15c74c62cf24e8271a1f65b31cc02ce3727a07da650c2db0a15c81f"
+  },
+  {
+   "shot": "cloud0110-S17-tab11.png",
+   "packed": "shots-b64/cloud0110-S17-tab11.jpg.b64",
+   "jpeg_bytes": 62804,
+   "b64_bytes": 84578,
+   "sha256_jpeg": "7f429c1294d10871530313c6c9d25896b4bb9b623adc8c9fe417e69b555ac7d1"
+  },
+  {
+   "shot": "cloud0110-S17-tab16.png",
+   "packed": "shots-b64/cloud0110-S17-tab16.jpg.b64",
+   "jpeg_bytes": 62795,
+   "b64_bytes": 84566,
+   "sha256_jpeg": "f00ec983390c902890afdd482afaaa4197ba85d21aca89396ce45b825e4c1734"
+  },
+  {
+   "shot": "cloud0110-S17-tab6.png",
+   "packed": "shots-b64/cloud0110-S17-tab6.jpg.b64",
+   "jpeg_bytes": 62833,
+   "b64_bytes": 84618,
+   "sha256_jpeg": "7ffb1a2194b728f937e4e67c23eb0ec0c8c7ac4ee368efc7a6c57f289da2b058"
+  },
+  {
+   "shot": "cloud0110-S18-dpi-restored.png",
+   "packed": "shots-b64/cloud0110-S18-dpi-restored.jpg.b64",
+   "jpeg_bytes": 24293,
+   "b64_bytes": 32716,
+   "sha256_jpeg": "4fe918c0d3d7433637e65bc51c93a100b69a5223d492b5ecb8d202425cc1accd"
+  },
+  {
+   "shot": "cloud0110-S18-dpi125-settings.png",
+   "packed": "shots-b64/cloud0110-S18-dpi125-settings.jpg.b64",
+   "jpeg_bytes": 24289,
+   "b64_bytes": 32712,
+   "sha256_jpeg": "16f4a01864ef7347af15eef5d5e9e1db369913b47525c802cd27fdc3dee770aa"
+  },
+  {
+   "shot": "cloud0110-S18-dpi150-settings.png",
+   "packed": "shots-b64/cloud0110-S18-dpi150-settings.jpg.b64",
+   "jpeg_bytes": 24289,
+   "b64_bytes": 32712,
+   "sha256_jpeg": "16f4a01864ef7347af15eef5d5e9e1db369913b47525c802cd27fdc3dee770aa"
+  },
+  {
+   "shot": "cloud0110-S18-restored-max.png",
+   "packed": "shots-b64/cloud0110-S18-restored-max.jpg.b64",
+   "jpeg_bytes": 24284,
+   "b64_bytes": 32704,
+   "sha256_jpeg": "98b47f383b30ad55fc1343e30026f5106487155380c272f9e841eb4e255cd9f1"
+  },
+  {
+   "shot": "cloud0110-S18-small-drawer.png",
+   "packed": "shots-b64/cloud0110-S18-small-drawer.jpg.b64",
+   "jpeg_bytes": 62778,
+   "b64_bytes": 84542,
+   "sha256_jpeg": "1c6001156dddb126a0d708ed530f91e31cf162020548e58546cf3ecb0d02ce26"
+  },
+  {
+   "shot": "cloud0110-S18-small-home.png",
+   "packed": "shots-b64/cloud0110-S18-small-home.jpg.b64",
+   "jpeg_bytes": 62813,
+   "b64_bytes": 84590,
+   "sha256_jpeg": "bc22b33ff6a35754360278356af2d7339ba7efe5308a16ebcebc0ddcf10a9679"
+  },
+  {
+   "shot": "cloud0110-S18-small-settings.png",
+   "packed": "shots-b64/cloud0110-S18-small-settings.jpg.b64",
+   "jpeg_bytes": 62764,
+   "b64_bytes": 84525,
+   "sha256_jpeg": "f236962fd25c127f6632de0b363d2eafe87274d91c5424adbe0a8f9a754d8cea"
+  },
+  {
+   "shot": "cloud0110-S20-back-models.png",
+   "packed": "shots-b64/cloud0110-S20-back-models.jpg.b64",
+   "jpeg_bytes": 62794,
+   "b64_bytes": 84566,
+   "sha256_jpeg": "61ed18d4650b3e25296bc9bd32df2381df51d74a4f85733792194a46fdd4c568"
+  },
+  {
+   "shot": "cloud0110-S20-edit-open.png",
+   "packed": "shots-b64/cloud0110-S20-edit-open.jpg.b64",
+   "jpeg_bytes": 62812,
+   "b64_bytes": 84590,
+   "sha256_jpeg": "baf96eb1e9b4053e333bf9696fb926f0bf63c5b31123eddc37e5ba73f700cfce"
+  },
+  {
+   "shot": "cloud0110-ST07-tab-during.png",
+   "packed": "shots-b64/cloud0110-ST07-tab-during.jpg.b64",
+   "jpeg_bytes": 37347,
+   "b64_bytes": 50294,
+   "sha256_jpeg": "50cd7af87c36bbcc709f637394a5413a4c0269b299fd22d44da2599a8847f31c"
+  },
+  {
+   "shot": "cloud0110-ST08-after-stop.png",
+   "packed": "shots-b64/cloud0110-ST08-after-stop.jpg.b64",
+   "jpeg_bytes": 40081,
+   "b64_bytes": 53979,
+   "sha256_jpeg": "f44b59232150694b49bbb65d82277e919641a3e672c9cbc4513aa8a76de6eec6"
+  },
+  {
+   "shot": "cloud0110-ST08-streaming.png",
+   "packed": "shots-b64/cloud0110-ST08-streaming.jpg.b64",
+   "jpeg_bytes": 40112,
+   "b64_bytes": 54019,
+   "sha256_jpeg": "8684783f49e4988d8554e608b25e4c34c0277acc20977b8d309c3c32d1a27527"
+  },
+  {
+   "shot": "cloud0110-ST09-reopened.png",
+   "packed": "shots-b64/cloud0110-ST09-reopened.jpg.b64",
+   "jpeg_bytes": 24291,
+   "b64_bytes": 32712,
+   "sha256_jpeg": "7256fc94b4d13b638cb0a1bba01464dfcad813fdb23357f886f15022ed2e67fc"
+  },
+  {
+   "shot": "cloud0110-ST10-after-kill.png",
+   "packed": "shots-b64/cloud0110-ST10-after-kill.jpg.b64",
+   "jpeg_bytes": 63031,
+   "b64_bytes": 84885,
+   "sha256_jpeg": "1f3468d659d8b23bd57591dd50fb268607ed91e9a4b124f1ff02966571b44214"
+  },
+  {
+   "shot": "cloud0110-ST11-session-a.png",
+   "packed": "shots-b64/cloud0110-ST11-session-a.jpg.b64",
+   "jpeg_bytes": 32777,
+   "b64_bytes": 44142,
+   "sha256_jpeg": "dd41f55bd24de5446b0621a2c6d97fc1c668fe0e29b9bd4cd53b579e3a35d60b"
+  },
+  {
+   "shot": "cloud0110-ST11-session-b.png",
+   "packed": "shots-b64/cloud0110-ST11-session-b.jpg.b64",
+   "jpeg_bytes": 33003,
+   "b64_bytes": 44445,
+   "sha256_jpeg": "5d8f3c48baa6c68ed4cd4437ee07372d159278379837e88cff38cd2787fe8c75"
+  },
+  {
+   "shot": "cloud0110-disc-mock-429-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-429-after.jpg.b64",
+   "jpeg_bytes": 57307,
+   "b64_bytes": 77177,
+   "sha256_jpeg": "7331987249521de5a9cbb04bac9fb6f9e3c6851633866ef2822cb634e0f3c712"
+  },
+  {
+   "shot": "cloud0110-disc-mock-429-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-429-before.jpg.b64",
+   "jpeg_bytes": 56892,
+   "b64_bytes": 76615,
+   "sha256_jpeg": "44dd6defee55b99afcc26fd23aa2889f60dd7addda4ea98be025cd0e9b9430b5"
+  },
+  {
+   "shot": "cloud0110-disc-mock-badjson-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-badjson-after.jpg.b64",
+   "jpeg_bytes": 57641,
+   "b64_bytes": 77625,
+   "sha256_jpeg": "9372f069a96b6195861f06ab76e20960fad26a4ceb91f45d0d1cd69ddcfd9969"
+  },
+  {
+   "shot": "cloud0110-disc-mock-badjson-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-badjson-before.jpg.b64",
+   "jpeg_bytes": 57157,
+   "b64_bytes": 76975,
+   "sha256_jpeg": "2b1aa0a370bee88db1fe6b06f8d2bfadb6aca784ca5eb95e1094d5824280e575"
+  },
+  {
+   "shot": "cloud0110-disc-mock-changing-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-changing-after.jpg.b64",
+   "jpeg_bytes": 57023,
+   "b64_bytes": 76793,
+   "sha256_jpeg": "b2c46ad36d542b8e1804f5480006203a075cd4b627bd0f271fc4927b419c11b7"
+  },
+  {
+   "shot": "cloud0110-disc-mock-changing-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-changing-before.jpg.b64",
+   "jpeg_bytes": 56979,
+   "b64_bytes": 76732,
+   "sha256_jpeg": "b2df96be2297ee819fed8e83591385e61bacf2a9b8ed793d35ec946b74b7c80b"
+  },
+  {
+   "shot": "cloud0110-disc-mock-flaky-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-flaky-after.jpg.b64",
+   "jpeg_bytes": 57068,
+   "b64_bytes": 76853,
+   "sha256_jpeg": "4574f42188d71ef6bef1b6ba2bb347e33800af3374384468aa681710a56ec5f0"
+  },
+  {
+   "shot": "cloud0110-disc-mock-flaky-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-flaky-before.jpg.b64",
+   "jpeg_bytes": 57061,
+   "b64_bytes": 76845,
+   "sha256_jpeg": "29e09ddb21934743f3b21f4092e095e73be50fbe644e346dae917ae0b069c59d"
+  },
+  {
+   "shot": "cloud0110-disc-mock-many185-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-many185-after.jpg.b64",
+   "jpeg_bytes": 57210,
+   "b64_bytes": 77043,
+   "sha256_jpeg": "09923ae77f55840dc2510c8828892deeed7b62af0ffbc12da757edb17cae8dab"
+  },
+  {
+   "shot": "cloud0110-disc-mock-many185-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-many185-before.jpg.b64",
+   "jpeg_bytes": 57217,
+   "b64_bytes": 77055,
+   "sha256_jpeg": "db18d94041be9df62c1975f4d54c40843e4f94684283745ae101d7efe1fe4c0b"
+  },
+  {
+   "shot": "cloud0110-disc-mock-wrongkey-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-wrongkey-after.jpg.b64",
+   "jpeg_bytes": 57429,
+   "b64_bytes": 77338,
+   "sha256_jpeg": "c49ee36c6dffe1b3fb7ec41055f424059a9864a7bee2c38183183a9966efa0e5"
+  },
+  {
+   "shot": "cloud0110-disc-mock-wrongkey-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-wrongkey-before.jpg.b64",
+   "jpeg_bytes": 57336,
+   "b64_bytes": 77213,
+   "sha256_jpeg": "7e6d2248fd6ad282b0b8517f59a6507753a744b3b2c44caf16ad73380e239353"
+  },
+  {
+   "shot": "cloud0110-disc-mock-zero-after.png",
+   "packed": "shots-b64/cloud0110-disc-mock-zero-after.jpg.b64",
+   "jpeg_bytes": 57302,
+   "b64_bytes": 77169,
+   "sha256_jpeg": "07e4f7abda1aa6f1ce66f6471efc4fe30865bbcd8f04b1b6d0c941bb6a45d113"
+  },
+  {
+   "shot": "cloud0110-disc-mock-zero-before.png",
+   "packed": "shots-b64/cloud0110-disc-mock-zero-before.jpg.b64",
+   "jpeg_bytes": 57039,
+   "b64_bytes": 76813,
+   "sha256_jpeg": "000a363355c30cdba43cf8e371e539445120fc0526efdb6d18484177c7dc9bfb"
+  }
+ ],
+ "shots_total_b64_bytes": 9325886,
+ "counts": {
+  "PASS": 29,
+  "FAIL": 4,
+  "BLOCKED": 1,
+  "NOT_RUN": 93,
+  "review_pending": 89,
+  "simulation": 2
+ },
+ "exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e"
+}

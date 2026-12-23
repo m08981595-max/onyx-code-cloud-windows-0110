@@ -1,0 +1,5 @@
+{
+ "scanned": "evidence+logs text under out/",
+ "leaks": [],
+ "excluded": "data-preview/settings.json (seed by design), screenshots (visual)"
+}
