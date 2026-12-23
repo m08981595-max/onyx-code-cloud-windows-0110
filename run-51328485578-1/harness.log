@@ -1,0 +1,229 @@
+12:09:11 === phase preflight_home ===
+12:09:13 display {'ok_1920x1080': True, 'detail': 'before=(1024, 768) rc=0 after=(1920, 1080)', 'screen_after': (1920, 1080), 'dpi': None}
+12:09:13 [ST-04] PASS بصمة EXE مطابقة 2045448e345e… (ZIP تُتحقق في الـworkflow قبل الفك)
+12:09:13 [ST-01] PASS تخطيط portable: exe+cmd بلا مثبت، data-preview بجانب exe عبر الـlauncher (سحابة، لا جهاز)
+12:09:13 [ST-14] PASS PARITY 0/425/31 منفصلة؛ Preview لا يُدّعى توأمًا في هذا التقرير
+12:09:14 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:09:51 shot cloud0110-00-home-ar.png
+12:09:51 [ST-06] FAIL النافذة لم تظهر خلال المهلة
+12:09:51 [ST-02] FAIL لا مقاييس عملية بعد الإقلاع
+12:09:51 [P-01] PASS settings مزروعة (مزودون/جلسة) قُرئت كما هي عند أول إقلاع — نظير حفظ data-preview
+12:09:51 [F-01] NOT_RUN مساحة العمل ظاهرة بالشريط — حسم بصري
+12:09:51 [F-02] NOT_RUN جلسة اهلا محفوظة تحت المساحة — حسم بصري
+12:09:51 [R-01] NOT_RUN فقاعة مستخدم عربية — حسم بصري
+12:09:51 [R-02] NOT_RUN رد مساعد عربي Markdown — حسم بصري
+12:09:51 [R-03] NOT_RUN عربي مختلط ONYX 123 — حسم بصري
+12:09:51 [R-04] NOT_RUN عنوان اهلا بالشريط والرأس — حسم بصري
+12:09:51 [R-06] NOT_RUN نقاط قائمة عربية — حسم بصري
+12:09:51 [R-07] NOT_RUN زر Quote قرب المحتوى العربي — حسم بصري
+12:09:51 [R-12] NOT_RUN أسطر عربية طويلة تلتف — حسم بصري
+12:09:51 [R-13] NOT_RUN كود/مسارات LTR داخل عربي — حسم بصري
+12:09:51 [ST-12] NOT_RUN الماسكوت لا يحجب Composer — حسم بصري (يُعاد مع قائمة نماذج مفتوحة)
+12:09:51 [ST-13] NOT_RUN صفوف أدوات/أيقونات — حسم بصري؛ لا صفوف أدوات مزروعة، قد يبقى غير محسوم
+12:09:53 shot cloud0110-R05-top-ar.png
+12:09:53 [R-05] NOT_RUN أول سطر رد عربي عند أعلى التمرير — حسم بصري؛ الإنجليزي في R05-top-en
+12:09:56 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:10:30 shot cloud0110-R05-top-en.png
+12:10:32 shot cloud0110-R05-top-en.png
+12:10:35 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:11:10 shot cloud0110-R14-md-ar.png
+12:11:10 [R-14] NOT_RUN جدول/عناوين/رابط Markdown عربي — حسم بصري
+12:11:10 === phase preflight_home done in 118.6s ===
+12:11:10 === phase composer_r10 ===
+12:11:12 phase composer_r10 ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:11:12 shot cloud0110-ERROR-composer_r10.png
+12:11:14 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:11:48 === phase composer_r10 done in 38.1s ===
+12:11:48 === phase settings_tour ===
+12:11:48 shot cloud0110-S-home-before.png
+12:11:50 shot cloud0110-S01-settings-open.png
+12:11:50 [S-01] NOT_RUN فتح Settings من الشريط — حسم بصري
+12:11:50 [S-02] NOT_RUN تبويبات Settings الثمانية — حسم بصري
+12:11:50 [S-03] NOT_RUN تمييز تبويب Models النشط — حسم بصري
+12:11:50 [S-04] NOT_RUN زر إغلاق X أعلى يمين المودال — حسم بصري
+12:11:50 [S-05] NOT_RUN تعتيم الخلفية خلف المودال — حسم بصري
+12:11:50 [S-10] NOT_RUN مسافة شارة active عن اسم المزود — حسم بصري
+12:11:50 [S-11] NOT_RUN نص شرح Models — حسم بصري
+12:11:50 [S-12] NOT_RUN زر Add model provider — حسم بصري
+12:11:50 [S-13] NOT_RUN بطاقة مزود: اسم/رابط/نموذج — حسم بصري
+12:11:50 [S-14] NOT_RUN أزرار Edit/Discover/Delete — حسم بصري
+12:11:50 [S-15] NOT_RUN حالة active خضراء — حسم بصري
+12:11:52 shot cloud0110-S09-tab-account.png
+12:11:54 shot cloud0110-S09-tab-general.png
+12:11:55 shot cloud0110-S09-tab-models.png
+12:11:57 shot cloud0110-S09-tab-presets.png
+12:11:58 shot cloud0110-S09-tab-remote.png
+12:12:00 shot cloud0110-S09-tab-language.png
+12:12:01 shot cloud0110-S09-tab-services.png
+12:12:03 shot cloud0110-S09-tab-about.png
+12:12:03 [S-09] NOT_RUN ارتفاع المودال مقابل محتوى كل تبويب (8 لقطات S09-tab-*) — قرار بصري لكل تبويب
+12:12:03 [S-19] NOT_RUN تبويبات Account..About تفتح بلا كسر — حسم بصري من لقطات S09-tab-*
+12:12:07 shot cloud0110-S20-edit-open.png
+12:12:10 shot cloud0110-S20-back-models.png
+12:12:10 [S-20] NOT_RUN رجوع Models يحفظ حالة Edit — حسم بصري قبل/بعد
+12:12:10 shot cloud0110-S17-tab1.png
+12:12:13 shot cloud0110-S17-tab6.png
+12:12:16 shot cloud0110-S17-tab11.png
+12:12:20 shot cloud0110-S17-tab16.png
+12:12:20 [S-17] NOT_RUN تنقل Tab بين التبويبات والحقول (لقطات S17) — حسم بصري لحلقة التركيز
+12:12:21 shot cloud0110-S07-after-esc.png
+12:12:21 [S-07] NOT_RUN غير محسوم آليًا: فرق الصورة غير حاسم فتح=0.08 إغلاق=4.37
+12:12:24 shot cloud0110-S08-open.png
+12:12:26 shot cloud0110-S08-outside-click.png
+12:12:27 [S-08] PASS النقر خارج المودال أغلقه (فرق صورة=4.37)
+12:12:29 shot cloud0110-S06-open.png
+12:12:31 shot cloud0110-S06-after-x.png
+12:12:32 [S-06] PASS النقر على X أغلق Settings (فرق صورة=4.29)
+12:12:32 === phase settings_tour done in 44.6s ===
+12:12:32 === phase model_menu ===
+12:12:35 shot cloud0110-M14-menu-top.png
+12:12:35 [M-14] NOT_RUN قائمة Composer تعرض النماذج — حسم بصري (185 في مرحلة many185)
+12:12:35 [M-15] NOT_RUN قائمة Composer قابلة للتمرير ضمن الشاشة — حسم بصري
+12:12:35 [M-17] NOT_RUN قسم Effort بعد النماذج — حسم بصري
+12:12:35 [M-18] NOT_RUN علامة النموذج الحالي في Composer — حسم بصري
+12:12:35 phase model_menu ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:12:36 shot cloud0110-ERROR-model_menu.png
+12:12:38 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:13:12 === phase model_menu done in 39.4s ===
+12:13:12 === phase discover ===
+12:13:14 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:13:50 shot cloud0110-disc-mock-many185-before.png
+12:14:11 shot cloud0110-disc-mock-many185-after.png
+12:14:12 [M-30] FAIL العدد/الترتيب غير متوقع: n=0
+12:14:12 [E-10] FAIL Discover 185 لم يكتمل/بطيء: n=0 dt=20.3s
+12:14:16 shot cloud0110-M04-edit-many185.png
+12:14:16 [M-04] NOT_RUN قائمة النماذج داخل Edit — حسم بصري
+12:14:16 [M-05] NOT_RUN شرح click to use / + separate provider — حسم بصري
+12:14:16 [M-06] NOT_RUN زر + بجانب كل نموذج — حسم بصري
+12:14:16 [M-10] NOT_RUN النموذج الحالي مميز دون تمرير — حسم بصري
+12:14:34 shot cloud0110-M07-M08-last-row.png
+12:14:34 [M-07] NOT_RUN تمرير Settings حتى آخر نموذج — حسم بصري
+12:14:34 [M-08] NOT_RUN آخر صف غير مقصوص (آخر نموذج بالحالة None) — حسم بصري
+12:14:36 phase discover ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:14:36 shot cloud0110-ERROR-discover.png
+12:14:38 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:15:12 === phase discover done in 120.3s ===
+12:15:12 === phase slow_concurrent ===
+12:15:15 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:15:53 shot cloud0110-M28-testing.png
+12:15:53 [M-28] NOT_RUN حالة testing… أثناء الاكتشاف — حسم بصري
+12:15:54 shot cloud0110-ST07-tab-during.png
+12:15:57 shot cloud0110-E11-closed-during.png
+12:16:29 shot cloud0110-E11-reopened.png
+12:16:30 [E-11] FAIL نتيجة Discover البطيء لم تصل بعد الإغلاق والعودة
+12:16:30 [E-12] NOT_RUN غير محسوم آليًا: models=[] others_changed=['mock-ok']
+12:16:30 [ST-07] NOT_RUN تنقل تبويبات أثناء Discover بطيء استجاب (لقطة عند 3.85s) — حسم بصري لعدم التجميد
+12:16:33 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:17:11 shot cloud0110-M27-concurrent.png
+12:17:52 [M-27] NOT_RUN غير محسوم آليًا: النقر الثاني/النتائج غير حاسمة slow=[] changing=['m26-old']
+12:17:52 === phase slow_concurrent done in 160.2s ===
+12:17:52 === phase e02_errors ===
+12:17:55 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:18:52 shot cloud0110-E02-mock-closed-20s.png
+12:18:52 E02 mock-closed elapsed=21.0 alive=False
+12:18:53 shot cloud0110-E02-mock-closed-retry.png
+12:18:57 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:19:53 shot cloud0110-E02-mock-drop-20s.png
+12:19:53 E02 mock-drop elapsed=21.0 alive=False
+12:19:55 shot cloud0110-E02-mock-drop-retry.png
+12:19:58 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:20:45 shot cloud0110-E02-mock-hang-10s.png
+12:20:45 E02 mock-hang elapsed=11.0 alive=False
+12:21:05 shot cloud0110-E02-mock-hang-30s.png
+12:21:05 E02 mock-hang elapsed=31.1 alive=False
+12:21:35 shot cloud0110-E02-mock-hang-60s.png
+12:21:35 E02 mock-hang elapsed=60.3 alive=False
+12:21:36 shot cloud0110-E02-mock-hang-retry.png
+12:21:37 [E-02] NOT_RUN Discover بلا شبكة (منفذ مغلق/drop/hang حتى 60s): أخطاء وزر إعادة محاولة — حسم بصري من اللقطات
+12:21:37 === phase e02_errors done in 224.8s ===
+12:21:37 === phase providers_crud ===
+12:21:40 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:22:18 shot cloud0110-P02-P03-edit-fields.png
+12:22:18 [P-02] NOT_RUN حقول Name/Base URL/Model في Edit — حسم بصري
+12:22:18 [P-03] NOT_RUN API key مقنّع افتراضيًا — حسم بصري
+12:22:19 shot cloud0110-P04-eye-show.png
+12:22:21 shot cloud0110-P04-eye-hide.png
+12:22:21 [P-04] NOT_RUN عين إظهار/إخفاء المفتاح (لقطتا show/hide، مفتاح وهمي) — حسم بصري
+12:22:24 shot cloud0110-M21-plus-copy.png
+12:22:24 [M-21] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+12:22:24 [M-22] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+12:22:24 [M-23] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+12:22:24 [M-24] NOT_RUN غير محسوم آليًا: نقر + آليًا غير حاسم new=[] — معايرة من اللقطة
+12:22:27 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:23:07 phase providers_crud ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:23:07 shot cloud0110-ERROR-providers_crud.png
+12:23:09 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:23:43 === phase providers_crud done in 125.9s ===
+12:23:43 === phase send_flows ===
+12:23:45 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:24:24 shot cloud0110-M11-edit-models.png
+12:24:26 shot cloud0110-M11-after-pick.png
+12:24:27 shot cloud0110-M12-chip-after.png
+12:24:27 [M-11] NOT_RUN غير محسوم آليًا: نقر صف النموذج آليًا غير حاسم model=mock-a — معايرة من اللقطة
+12:24:27 [M-12] NOT_RUN غير محسوم آليًا: لم يُثبت اختيار Settings
+12:24:27 [M-13] NOT_RUN غير محسوم آليًا: لم يُثبت اختيار Settings
+12:24:29 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:25:05 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:25:41 phase send_flows ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:25:41 shot cloud0110-ERROR-send_flows.png
+12:25:43 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:26:17 === phase send_flows done in 154.1s ===
+12:26:17 === phase folders ===
+12:26:17 shot cloud0110-F03-plus.png
+12:26:17 [F-03] NOT_RUN زر + لإضافة مساحة — حسم بصري
+12:26:21 shot cloud0110-F04-native-picker.png
+12:26:21 [F-04] NOT_RUN فتح منتقي مجلد Windows الأصلي — حسم بصري
+12:26:22 shot cloud0110-F05-after-cancel.png
+12:26:22 [F-05] PASS إلغاء المنتقي لم يغيّر المساحة في الحالة
+12:26:26 shot cloud0110-F06-picker.png
+12:26:27 phase folders ERROR ArgumentError('argument 2: OverflowError: int too long to convert')
+12:26:27 shot cloud0110-ERROR-folders.png
+12:26:30 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:27:03 === phase folders done in 46.1s ===
+12:27:03 === phase s18_dpi ===
+12:27:03 shot cloud0110-S18-small-home.png
+12:27:05 shot cloud0110-S18-small-drawer.png
+12:27:08 shot cloud0110-S18-small-settings.png
+12:27:09 shot cloud0110-S18-restored-max.png
+12:27:11 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:27:47 shot cloud0110-S18-dpi125-settings.png
+12:27:48 S18 dpi125 {'log_pixels_set': 120, 'window_dpi': None, 'rect': None, 'screen': (1920, 1080)}
+12:27:51 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:28:27 shot cloud0110-S18-dpi150-settings.png
+12:28:28 S18 dpi150 {'log_pixels_set': 144, 'window_dpi': None, 'rect': None, 'screen': (1920, 1080)}
+12:28:30 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:29:04 shot cloud0110-S18-dpi-restored.png
+12:29:04 [S-18] BLOCKED نافذة صغيرة صُوِّرت، لكن تكبير registry لم يُطبَّق على جلسة الـrunner (DPI={'125': {'log_pixels_set': 120, 'window_dpi': None, 'rect': None, 'screen': (1920, 1080)}, '150': {'log_pixels_set': 144, 'window_dpi': None, 'rect': None, 'screen': (1920, 1080)}, 'restored_backup': {'LogPixels': None, 'Win8DpiScaling': 0}, 'dpi_after_restore': None}) — يحتاج logoff/جهازًا؛ لا PASS للتكبير
+12:29:04 === phase s18_dpi done in 121.1s ===
+12:29:04 === phase lang_scope ===
+12:29:07 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:29:40 shot cloud0110-R16-lang-ar-home.png
+12:29:43 shot cloud0110-S16-lang-ar-settings.png
+12:29:45 shot cloud0110-S16-lang-ar-models.png
+12:29:48 shot cloud0110-R16-lang-ar-menu.png
+12:29:49 [S-16] FAIL يبقى FAIL نطاق: تعريب Settings الكامل قرار عبد الله/ChatGPT؛ لقطات lang_ar للمراجعة ولا تُقلب PASS إلا بإثبات بصري كامل
+12:29:49 [R-16] FAIL يبقى FAIL نطاق: قلب RTL الكامل غير منفذ/قرار نطاق؛ لقطات lang_ar للمراجعة
+12:29:51 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:30:25 === phase lang_scope done in 80.4s ===
+12:30:25 === phase stability ===
+12:30:27 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:31:01 shot cloud0110-ST09-reopened.png
+12:31:01 [ST-09] FAIL الاستعادة ناقصة sessions_eq=True active=mock-e08
+12:31:02 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:31:36 shot cloud0110-ST10-after-kill.png
+12:31:36 [ST-10] FAIL (sim) killed=True window=False data_ok=True
+12:31:39 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:32:15 shot cloud0110-E13-readonly-settings.png
+12:32:17 shot cloud0110-E13-after-close.png
+12:32:17 [E-13] NOT_RUN settings.json read-only أثناء الحفظ: ظهور خطأ persist — حسم بصري
+12:32:22 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:32:58 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:33:34 shot cloud0110-P10-single-provider.png
+12:33:36 shot cloud0110-P10-delete-last.png
+12:33:38 shot cloud0110-P10-after-delete-last.png
+12:33:39 [P-10] NOT_RUN حذف آخر مزود: المزودون بعده=1؛ رسالة بدل الصمت بصرية — حسم مراجع
+12:33:44 launch D:\a\onyx-code-cloud-windows-0110\onyx-code-cloud-windows-0110\app\ONYX-CODE-Preview-0.1.10\ONYX-CODE-Preview.cmd env_harness=[]
+12:34:18 [P-15] PASS canary الوهمي غائب عن كل نصوص الأدلة وسجل mock (auth_len فقط)؛ اللقطات بصرية
+12:34:18 === phase stability done in 233.3s ===
+12:34:19 COUNTS {'PASS': 8, 'FAIL': 9, 'BLOCKED': 1, 'NOT_RUN': 109, 'review_pending': 60, 'simulation': 1}
+12:34:19 results.json written
