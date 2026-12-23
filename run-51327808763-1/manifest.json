@@ -1,0 +1,18 @@
+{
+ "files": [
+  "results.json",
+  "harness.log",
+  "evidence/preflight.json"
+ ],
+ "shots": [],
+ "shots_total_b64_bytes": 0,
+ "counts": {
+  "PASS": 1,
+  "FAIL": 0,
+  "BLOCKED": 0,
+  "NOT_RUN": 126,
+  "review_pending": 0,
+  "simulation": 0
+ },
+ "exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e"
+}
