@@ -1,0 +1,768 @@
+{
+ "source": "preview0110-matrix-plan.md (tracker definitions, prior status 0.1.9)",
+ "count": 127,
+ "items": [
+  {
+   "id": "S-01",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "فتح Settings من الشريط الجانبي"
+  },
+  {
+   "id": "S-02",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "تبويبات Settings الثمانية ظاهرة"
+  },
+  {
+   "id": "S-03",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "تمييز تبويب Models النشط"
+  },
+  {
+   "id": "S-04",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "زر إغلاق X ظاهر أعلى يمين المودال"
+  },
+  {
+   "id": "S-05",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "تعتيم الخلفية خلف المودال"
+  },
+  {
+   "id": "S-06",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "النقر على X يغلق ويعيد التركيز للمحادثة"
+  },
+  {
+   "id": "S-07",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "Esc يغلق Settings"
+  },
+  {
+   "id": "S-08",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "النقر خارج المودال يغلق/لا يغلق بسلوك متوقع"
+  },
+  {
+   "id": "S-09",
+   "category": "S",
+   "prior_019": "بلا قرار نهائي",
+   "title_ar": "ارتفاع المودال متناسب مع محتوى Models"
+  },
+  {
+   "id": "S-10",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "مسافة شارة active عن اسم المزود"
+  },
+  {
+   "id": "S-11",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "نص شرح Models واضح قبل الاكتشاف"
+  },
+  {
+   "id": "S-12",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "زر Add model provider ظاهر"
+  },
+  {
+   "id": "S-13",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "بطاقة المزود: الاسم والرابط والنموذج"
+  },
+  {
+   "id": "S-14",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "أزرار Edit/Discover/Delete على البطاقة"
+  },
+  {
+   "id": "S-15",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "حالة active خضراء مميزة"
+  },
+  {
+   "id": "S-16",
+   "category": "S",
+   "prior_019": "FAIL",
+   "title_ar": "Settings بالعربية عند lang_ar"
+  },
+  {
+   "id": "S-17",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "تنقل كيبورد Tab بين التبويبات والحقول"
+  },
+  {
+   "id": "S-18",
+   "category": "S",
+   "prior_019": "NOT_RUN (جزئي/جهاز)",
+   "title_ar": "Settings عند نافذة صغيرة/تكبير 125-150%"
+  },
+  {
+   "id": "S-19",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "تبويبات Account/General/Presets/Remote/Language/Services/About تفتح بلا كسر"
+  },
+  {
+   "id": "S-20",
+   "category": "S",
+   "prior_019": "PASS",
+   "title_ar": "رجوع لتبويب Models يحفظ حالة Edit المفتوحة"
+  },
+  {
+   "id": "M-01",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "Discover على tokenrouter الحالي ينجح"
+  },
+  {
+   "id": "M-02",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "عدد النماذج 185 معروض بدقة"
+  },
+  {
+   "id": "M-03",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "زمن الاكتشاف معروض ms"
+  },
+  {
+   "id": "M-04",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "قائمة النماذج تظهر داخل Edit"
+  },
+  {
+   "id": "M-05",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "شرح click to use / + separate provider"
+  },
+  {
+   "id": "M-06",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "زر + بجانب كل نموذج ظاهر"
+  },
+  {
+   "id": "M-07",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "قائمة Settings قابلة للتمرير حتى آخر نموذج"
+  },
+  {
+   "id": "M-08",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "آخر صف غير مقصوص بصريًا"
+  },
+  {
+   "id": "M-09",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "بحث/فلترة داخل 185 نموذجًا في Settings"
+  },
+  {
+   "id": "M-10",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "النموذج الحالي مميز ومرئي دون تمرير"
+  },
+  {
+   "id": "M-11",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اختيار نموذج من Settings يغيّر pr.model"
+  },
+  {
+   "id": "M-12",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اختيار Settings يحدّث شريحة Composer فورًا"
+  },
+  {
+   "id": "M-13",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "إرسال رسالة بعد تغيير النموذج من Settings"
+  },
+  {
+   "id": "M-14",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "قائمة Composer تعرض كل 185 نموذجًا"
+  },
+  {
+   "id": "M-15",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "قائمة Composer قابلة للتمرير ضمن الشاشة"
+  },
+  {
+   "id": "M-16",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "بحث داخل قائمة Composer"
+  },
+  {
+   "id": "M-17",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "قسم Effort قابل للوصول بعد النماذج"
+  },
+  {
+   "id": "M-18",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "علامة النموذج الحالي في Composer صحيحة"
+  },
+  {
+   "id": "M-19",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اختيار نموذج Composer يربط هذه المحادثة فقط"
+  },
+  {
+   "id": "M-20",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اختيار Composer لا يقلب المزود العالمي"
+  },
+  {
+   "id": "M-21",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "زر + ينشئ مزودًا منفصلًا بنفس المفتاح"
+  },
+  {
+   "id": "M-22",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "تكرار + لنفس النموذج لا يصنع نسخًا مكررة"
+  },
+  {
+   "id": "M-23",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اسم النسخة المنفصلة مقروء وغير مفرط الطول"
+  },
+  {
+   "id": "M-24",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "النسخة المنفصلة غير مفعّلة افتراضيًا"
+  },
+  {
+   "id": "M-25",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "تفعيل نسخة منفصلة وإرسال بها"
+  },
+  {
+   "id": "M-26",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "Discover ثانٍ يحدّث القائمة والعدد"
+  },
+  {
+   "id": "M-27",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "Discover أثناء Discover آخر لا يفقد نتيجة"
+  },
+  {
+   "id": "M-28",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "حالة testing… ظاهرة أثناء الاكتشاف"
+  },
+  {
+   "id": "M-29",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "اكتشاف مزود بلا نماذج سابقة يعرض رسالة إرشادية"
+  },
+  {
+   "id": "M-30",
+   "category": "M",
+   "prior_019": "PASS",
+   "title_ar": "ترتيب النماذج ثابت/أبجدي وقابل للتنبؤ"
+  },
+  {
+   "id": "P-01",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "حفظ مزود/جلسة 0.1.1 عند نسخ data-preview"
+  },
+  {
+   "id": "P-02",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "حقول Name/Base URL/Model في Edit"
+  },
+  {
+   "id": "P-03",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "API key مقنّع افتراضيًا"
+  },
+  {
+   "id": "P-04",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "عين إظهار/إخفاء المفتاح تعمل وتعيد الإخفاء"
+  },
+  {
+   "id": "P-05",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "تعديل Name/Base/Model/Key ثم إغلاق وإعادة تشغيل يحفظ"
+  },
+  {
+   "id": "P-06",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "Add provider ثم إغلاق/إعادة تشغيل يحفظ"
+  },
+  {
+   "id": "P-07",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "إعادة تسمية مزود لا تكسر ربط الجلسات"
+  },
+  {
+   "id": "P-08",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "أسماء مزودين مكررة مرفوضة/مميزة"
+  },
+  {
+   "id": "P-09",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "حذف مزود يطلب تأكيدًا"
+  },
+  {
+   "id": "P-10",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "حذف آخر مزود يعطي رسالة بدل صمت"
+  },
+  {
+   "id": "P-11",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "حذف المزود النشط يفعّل بديلًا متوقعًا"
+  },
+  {
+   "id": "P-12",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "Activate يبدل النشط ويحفظ"
+  },
+  {
+   "id": "P-13",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "Base URL خاطئ/ناقص يُرفض برسالة قبل الحفظ/الاكتشاف"
+  },
+  {
+   "id": "P-14",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "مفتاح فارغ: رسالة واضحة لا انهيار"
+  },
+  {
+   "id": "P-15",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "المفتاح لا يظهر في اللقطات/السجلات/الأخطاء"
+  },
+  {
+   "id": "P-16",
+   "category": "P",
+   "prior_019": "PASS",
+   "title_ar": "نماذج مكتشفة تبقى بعد إعادة التشغيل"
+  },
+  {
+   "id": "F-01",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "مساحة ONYX-CODE-Preview-0.1 ظاهرة بالشريط"
+  },
+  {
+   "id": "F-02",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "جلسة اهلا محفوظة تحت المساحة"
+  },
+  {
+   "id": "F-03",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "زر + لإضافة مساحة ظاهر"
+  },
+  {
+   "id": "F-04",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "فتح منتقي مجلد Windows الأصلي"
+  },
+  {
+   "id": "F-05",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "إلغاء المنتقي لا يغير المساحة"
+  },
+  {
+   "id": "F-06",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "اختيار مجلد يعتمده كمساحة نشطة"
+  },
+  {
+   "id": "F-07",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "الاعتماد يحدّث جلسة/ملفات/خدمات/terminal cwd معًا"
+  },
+  {
+   "id": "F-08",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "مجلد عربي/مسافات في الاسم"
+  },
+  {
+   "id": "F-09",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "مجلد على قرص آخر D:"
+  },
+  {
+   "id": "F-10",
+   "category": "F",
+   "prior_019": "BLOCKED",
+   "title_ar": "مسار UNC/شبكة"
+  },
+  {
+   "id": "F-11",
+   "category": "F",
+   "prior_019": "NOT_RUN (جزئي/جهاز)",
+   "title_ar": "مجلد بلا صلاحية قراءة: خطأ واضح وبقاء الحالة"
+  },
+  {
+   "id": "F-12",
+   "category": "F",
+   "prior_019": "بلا قرار نهائي",
+   "title_ar": "مجلد محذوف بعد الاعتماد ثم إعادة تشغيل"
+  },
+  {
+   "id": "F-13",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "منتقي داخلي fallback عند فشل الأصلي"
+  },
+  {
+   "id": "F-14",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "تنقل Up/Enter/Cancel/Open this folder بالداخلي"
+  },
+  {
+   "id": "F-15",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "Esc يغلق المنتقي الداخلي"
+  },
+  {
+   "id": "F-16",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "المجلدات المخفية مستبعدة افتراضيًا"
+  },
+  {
+   "id": "F-17",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "قائمة مجلد ضخم محدودة ولا تجمّد الواجهة"
+  },
+  {
+   "id": "F-18",
+   "category": "F",
+   "prior_019": "PASS",
+   "title_ar": "إعادة تشغيل تستعيد آخر مساحة معتمدة"
+  },
+  {
+   "id": "R-01",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "فقاعة مستخدم عربية بترتيب كلمات صحيح"
+  },
+  {
+   "id": "R-02",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "رد مساعد عربي Markdown بترتيب صحيح"
+  },
+  {
+   "id": "R-03",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "عربي مختلط ONYX 123 داخل فقاعة"
+  },
+  {
+   "id": "R-04",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "عنوان جلسة اهلا عربي بالشريط والرأس"
+  },
+  {
+   "id": "R-05",
+   "category": "R",
+   "prior_019": "بلا قرار نهائي",
+   "title_ar": "أول سطر رد مساعد غير مقصوص عند فاصل التبويبات"
+  },
+  {
+   "id": "R-06",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "نقاط/أيقونات قائمة عربية بمحاذاة منطقية"
+  },
+  {
+   "id": "R-07",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "زر Quote قريب من محتواه العربي"
+  },
+  {
+   "id": "R-08",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "كتابة عربية في Composer تظهر مشكّلة يمينًا"
+  },
+  {
+   "id": "R-09",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "مؤشر caret عربي في موضعه البصري الصحيح"
+  },
+  {
+   "id": "R-10",
+   "category": "R",
+   "prior_019": "FAIL",
+   "title_ar": "تحديد نص عربي بالفأرة/Shift يطابق المرئي"
+  },
+  {
+   "id": "R-11",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "حذف/Backspace عربي مختلط بإنجليزي وأرقام"
+  },
+  {
+   "id": "R-12",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "أسطر عربية طويلة تلتف دون قص"
+  },
+  {
+   "id": "R-13",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "كود/مسارات LTR داخل عربي لا تنقلب"
+  },
+  {
+   "id": "R-14",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "جدول/عناوين/روابط Markdown عربية"
+  },
+  {
+   "id": "R-15",
+   "category": "R",
+   "prior_019": "PASS",
+   "title_ar": "نسخ نص عربي يلصق بترتيب منطقي"
+  },
+  {
+   "id": "R-16",
+   "category": "R",
+   "prior_019": "FAIL",
+   "title_ar": "واجهة عربية كاملة الاتجاه عند lang_ar"
+  },
+  {
+   "id": "E-01",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "Discover بمفتاح خاطئ: خطأ مقروء لا انهيار"
+  },
+  {
+   "id": "E-02",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "Discover بلا شبكة/مهلة: خطأ وزر قابل لإعادة المحاولة"
+  },
+  {
+   "id": "E-03",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "Discover يرجع 0 نموذج: لا تبقى قائمة قديمة مضللة"
+  },
+  {
+   "id": "E-04",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "Discover يفشل بعد نجاح: القائمة القديمة موسومة كقديمة"
+  },
+  {
+   "id": "E-05",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "رد /models مشوّه/غير JSON: خطأ آمن"
+  },
+  {
+   "id": "E-06",
+   "category": "E",
+   "prior_019": "BLOCKED",
+   "title_ar": "نموذج مختار حُذف من المزود: إرسال يعطي خطأ واضح"
+  },
+  {
+   "id": "E-07",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "429/حد معدل أثناء Discover/إرسال يعرض retry-after"
+  },
+  {
+   "id": "E-08",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "Base URL بمسار /chat/completions زائد يُطبَّع"
+  },
+  {
+   "id": "E-09",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "أسماء نماذج طويلة/Unicode لا تكسر البطاقة"
+  },
+  {
+   "id": "E-10",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "185+ نموذجًا لا تجمّد فتح Settings/Edit"
+  },
+  {
+   "id": "E-11",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "إغلاق Settings أثناء Discover ثم عودة النتيجة"
+  },
+  {
+   "id": "E-12",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "حذف/إعادة ترتيب مزود أثناء Discover لا يلصق النتيجة بغيره"
+  },
+  {
+   "id": "E-13",
+   "category": "E",
+   "prior_019": "PASS",
+   "title_ar": "أخطاء persist (قرص ممتلئ/صلاحية) ظاهرة للمستخدم"
+  },
+  {
+   "id": "ST-01",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "تثبيت portable بجانب الأصلي دون استبداله"
+  },
+  {
+   "id": "ST-02",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "تشغيل التطبيق وبقاء العملية ~101MB WS"
+  },
+  {
+   "id": "ST-03",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "Direct متاح وقت الفحص 0.1.1-direct"
+  },
+  {
+   "id": "ST-04",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "بصمات ZIP/EXE موثقة"
+  },
+  {
+   "id": "ST-05",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "مقارنة RAM/CPU عادلة ضد الأصلي بنفس الحمل"
+  },
+  {
+   "id": "ST-06",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "إقلاع بارد زمنه مقاس"
+  },
+  {
+   "id": "ST-07",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "فتح Settings/Discover لا يجمد الواجهة"
+  },
+  {
+   "id": "ST-08",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "إرسال/بث طويل ثم إيقاف لا يعلق"
+  },
+  {
+   "id": "ST-09",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "إغلاق/إعادة فتح يستعيد جلسات ومزود ونماذج"
+  },
+  {
+   "id": "ST-10",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "انهيار/قتل عملية أثناء حفظ لا يفسد البيانات"
+  },
+  {
+   "id": "ST-11",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "تعدد جلسات متوازية لا يخلط النماذج/الردود"
+  },
+  {
+   "id": "ST-12",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "روبوت/ماسكوت لا يحجب Composer أو القوائم"
+  },
+  {
+   "id": "ST-13",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "صفوف أدوات done مقروءة بلا تشوه أيقونات"
+  },
+  {
+   "id": "ST-14",
+   "category": "ST",
+   "prior_019": "PASS",
+   "title_ar": "PARITY لا يُدّعى توأمًا: 0/425/31"
+  }
+ ]
+}

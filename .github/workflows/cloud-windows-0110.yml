@@ -1,0 +1,149 @@
+# ONYX CODE Preview 0.1.10 — فحص Windows سحابي (مصفوفة 127)
+# يُشغَّل عند push لفرع cloud-windows-0110 فقط. النتائج تُرفع artifacts
+# وتُcommit على فرع cloud-results-0110 (فرع مختلف + GITHUB_TOKEN + [skip ci]
+# = لا حلقة تشغيل). مستوى الإثبات: runner سحابي != جهاز عبد الله.
+name: cloud-windows-0110
+
+'on':
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cloud-windows-0110
+  cancel-in-progress: false
+
+env:
+  EXPECTED_ZIP_SHA256: 80232ab6b24fbf461886821c188fc689f14a47bfbdd4a521a2d74549c0ebbc3b
+  EXPECTED_EXE_SHA256: 2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow (screenshots)
+        shell: pwsh
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install Pillow
+          python -c "import PIL; print('Pillow', PIL.__version__)"
+
+      - name: Decode payload parts and verify ZIP/EXE hashes
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $parts = Get-ChildItem -Path 'cloud0110/payload' -Filter 'part-*.b64' |
+                   Sort-Object Name
+          if (-not $parts -or $parts.Count -eq 0) {
+            throw 'No payload parts under cloud0110/payload/part-*.b64'
+          }
+          Write-Host "payload parts: $($parts.Name -join ', ')"
+          $b64 = ($parts | ForEach-Object { Get-Content -Raw $_.FullName }) -join ''
+          $b64 = $b64 -replace '\s', ''
+          $zipBytes = [Convert]::FromBase64String($b64)
+          [IO.File]::WriteAllBytes("$PWD\ONYX-CODE-Preview-0.1.10.zip", $zipBytes)
+          $zipHash = (Get-FileHash 'ONYX-CODE-Preview-0.1.10.zip' -Algorithm SHA256).Hash.ToLower()
+          Write-Host "ZIP sha256 $zipHash"
+          if ($zipHash -ne $env:EXPECTED_ZIP_SHA256) { throw "ZIP hash mismatch: $zipHash" }
+          Expand-Archive -Path 'ONYX-CODE-Preview-0.1.10.zip' -DestinationPath 'app' -Force
+          $exes = Get-ChildItem -Path 'app' -Recurse -Filter 'ONYX-CODE-Preview.exe'
+          if ($exes.Count -ne 1) { throw "expected exactly one exe, found $($exes.Count)" }
+          $exeHash = (Get-FileHash $exes[0].FullName -Algorithm SHA256).Hash.ToLower()
+          Write-Host "EXE $($exes[0].FullName) sha256 $exeHash"
+          if ($exeHash -ne $env:EXPECTED_EXE_SHA256) { throw "EXE hash mismatch: $exeHash" }
+
+      - name: Run matrix127 harness (isolated seed + local mock)
+        id: harness
+        shell: pwsh
+        run: |
+          python cloud0110/harness.py --app-dir app --out results-raw
+          $code = $LASTEXITCODE
+          Write-Host "harness exit $code (0=completed, 3=phase errors; item FAILs are data)"
+          "harness_exit=$code" >> $env:GITHUB_OUTPUT
+          exit 0
+
+      - name: Pack results (text + compressed screenshots base64)
+        if: always()
+        shell: pwsh
+        run: |
+          python cloud0110/pack_results.py --src results-raw --dst results-out
+          Write-Host "pack exit $LASTEXITCODE"
+          exit 0
+
+      - name: Upload artifacts (packed + raw screenshots)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: onyx0110-results-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            results-out
+            results-raw/shots
+            results-raw/results.json
+            results-raw/harness.log
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Commit results to cloud-results-0110 branch
+        if: always()
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $src = "$env:GITHUB_WORKSPACE\results-out"
+          if (-not (Test-Path $src)) { Write-Host 'no results-out to commit'; exit 0 }
+          $dst = Join-Path $env:RUNNER_TEMP 'results-repo'
+          $url = "https://x-access-token:$env:GITHUB_TOKEN@github.com/$env:GITHUB_REPOSITORY.git"
+          git clone --depth 1 --branch cloud-results-0110 $url $dst 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            Write-Host 'results branch does not exist yet; creating orphan'
+            git clone --depth 1 $url $dst
+            Push-Location $dst
+            git checkout --orphan cloud-results-0110
+            git rm -rf . 2>$null | Out-Null
+            Pop-Location
+          }
+          $runDir = "run-$env:GITHUB_RUN_ID-$env:GITHUB_RUN_ATTEMPT"
+          New-Item -ItemType Directory -Force -Path "$dst\$runDir" | Out-Null
+          Copy-Item -Recurse -Force "$src\*" "$dst\$runDir\"
+          Set-Content -Path "$dst\LATEST.txt" -Value $runDir
+          Push-Location $dst
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host 'nothing to commit'
+          } else {
+            git commit -m "cloud0110 results $runDir [skip ci]"
+            git push origin HEAD:cloud-results-0110
+            if ($LASTEXITCODE -ne 0) {
+              Write-Host 'push raced; fetch/rebase/retry once'
+              git fetch origin cloud-results-0110
+              git rebase origin/cloud-results-0110
+              git push origin HEAD:cloud-results-0110
+            }
+          }
+          Pop-Location
+
+      - name: Summary and gate
+        if: always()
+        shell: pwsh
+        run: |
+          if (Test-Path 'results-raw/results.json') {
+            python -c "import json; r=json.load(open('results-raw/results.json',encoding='utf-8')); print('COUNTS', r['counts']); print('FAIL', [i['id'] for i in r['items'] if i['verdict']=='FAIL']); print('BLOCKED', [i['id'] for i in r['items'] if i['verdict']=='BLOCKED'])"
+          } else {
+            Write-Host 'NO results.json produced'
+          }
+          $code = '${{ steps.harness.outputs.harness_exit }}'
+          Write-Host "harness_exit=$code"
+          if ($code -ne '0') { throw "harness did not complete cleanly (exit $code); results still committed above" }

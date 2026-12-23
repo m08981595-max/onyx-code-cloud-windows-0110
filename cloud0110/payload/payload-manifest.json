@@ -1,0 +1,36 @@
+{
+ "zip_sha256": "80232ab6b24fbf461886821c188fc689f14a47bfbdd4a521a2d74549c0ebbc3b",
+ "zip_bytes": 34255501,
+ "parts": [
+  {
+   "name": "part-000.b64",
+   "raw_bytes": 6291456,
+   "b64_bytes": 8472495
+  },
+  {
+   "name": "part-001.b64",
+   "raw_bytes": 6291456,
+   "b64_bytes": 8472495
+  },
+  {
+   "name": "part-002.b64",
+   "raw_bytes": 6291456,
+   "b64_bytes": 8472495
+  },
+  {
+   "name": "part-003.b64",
+   "raw_bytes": 6291456,
+   "b64_bytes": 8472495
+  },
+  {
+   "name": "part-004.b64",
+   "raw_bytes": 6291456,
+   "b64_bytes": 8472495
+  },
+  {
+   "name": "part-005.b64",
+   "raw_bytes": 2798221,
+   "b64_bytes": 3768274
+  }
+ ]
+}
