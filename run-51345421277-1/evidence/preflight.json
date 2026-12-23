@@ -1,0 +1,25 @@
+{
+ "exe": "D:\\a\\onyx-code-cloud-windows-0110\\onyx-code-cloud-windows-0110\\app\\ONYX-CODE-Preview-0.1.10\\ONYX-CODE-Preview.exe",
+ "parity": "0/425/31",
+ "proof_level": "cloud Windows runner (GitHub Actions windows-latest) != owner device",
+ "started": "2026-12-23T13:36:14",
+ "runner_os": "Windows",
+ "github_run_id": "51345421277",
+ "github_sha": "317cdbd8f5b9219d327f812034c551c4b8f16e05",
+ "exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e",
+ "expected_exe_sha256": "2045448e345e57c1175c23a358ceba9d276f27de924e52d531b293390c8fef1e",
+ "expected_zip_sha256": "80232ab6b24fbf461886821c188fc689f14a47bfbdd4a521a2d74549c0ebbc3b",
+ "screen_before": [
+  1024,
+  768
+ ],
+ "display": {
+  "ok_1920x1080": true,
+  "detail": "before=(1024, 768) rc=0 after=(1920, 1080)",
+  "screen_after": [
+   1920,
+   1080
+  ],
+  "dpi": null
+ }
+}
